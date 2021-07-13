@@ -1,7 +1,7 @@
 # Bike Compatibility Table
 
 |Make|Model|Compatible|Speed|Cadence|Power|HRM|Auto Resistance|Notes|
---- | --- | --- | ---| ---|
+|---|---|---|---|---|---|---|---|---|
 |Peloton|Bike|Yes|Yes|Yes|Yes|Yes|Yes||
 |Peloton|Bike+|Yes|Yes|Yes|Yes|Yes|Yes||
 |Echelon|EX-15 / Sport|Yes|Yes|Yes|Yes|Yes|No||
