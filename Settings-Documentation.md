@@ -6,6 +6,6 @@
 |---|---|
 |UI Zoom|Zoom setting of the UI elements, from 0%-100%. Use smaller numbers to fit more information on the screen at once.|
 |Player Weight||
-|||
-|||
-|||
+|Player Age||
+|FTP Value||
+|Email||
