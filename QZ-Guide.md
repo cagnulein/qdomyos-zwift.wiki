@@ -217,3 +217,49 @@
 <!-- wp:paragraph -->
 <p>Remember to enable all the permissions in order to have Heart Rate value in qdomyos-zwift from your Apple Watch</p>
 <!-- /wp:paragraph -->
+
+<!-- wp:core-embed/youtube {"url":"https://youtu.be/HCV-AqXOn8A","type":"video","providerNameSlug":"youtube","className":"wp-embed-aspect-16-9 wp-has-aspect-ratio"} -->
+<figure class="wp-block-embed-youtube wp-block-embed is-type-video is-provider-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
+https://youtu.be/HCV-AqXOn8A
+</div></figure>
+<!-- /wp:core-embed/youtube -->
+
+<!-- wp:heading {"level":4} -->
+<h4>Peloton Auto Resistance</h4>
+<!-- /wp:heading -->
+
+<!-- wp:core-embed/youtube {"url":"https://www.youtube.com/watch?v=4UzZeb4Du2w","type":"video","providerNameSlug":"youtube","className":"wp-embed-aspect-16-9 wp-has-aspect-ratio"} -->
+<figure class="wp-block-embed-youtube wp-block-embed is-type-video is-provider-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
+https://www.youtube.com/watch?v=4UzZeb4Du2w
+</div></figure>
+<!-- /wp:core-embed/youtube -->
+
+<!-- wp:heading {"level":3} -->
+<h3>Zwift Integration</h3>
+<!-- /wp:heading -->
+
+<!-- wp:core-embed/youtube {"url":"https://youtu.be/AnJ-sQzNUEs","type":"video","providerNameSlug":"youtube","className":"wp-embed-aspect-4-3 wp-has-aspect-ratio"} -->
+<figure class="wp-block-embed-youtube wp-block-embed is-type-video is-provider-youtube wp-embed-aspect-4-3 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
+https://youtu.be/AnJ-sQzNUEs
+</div></figure>
+<!-- /wp:core-embed/youtube -->
+
+<!-- wp:heading {"level":3} -->
+<h3>FulGaz Integration</h3>
+<!-- /wp:heading -->
+
+<!-- wp:core-embed/youtube {"url":"https://youtu.be/RZdPpG3hG1s","type":"video","providerNameSlug":"youtube","className":"wp-embed-aspect-16-9 wp-has-aspect-ratio"} -->
+<figure class="wp-block-embed-youtube wp-block-embed is-type-video is-provider-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
+https://youtu.be/RZdPpG3hG1s
+</div></figure>
+<!-- /wp:core-embed/youtube -->
+
+<!-- wp:heading {"level":3} -->
+<h3>RGT Integration</h3>
+<!-- /wp:heading -->
+
+<!-- wp:core-embed/youtube {"url":"https://youtu.be/QN2oVMrWbcQ","type":"video","providerNameSlug":"youtube","className":"wp-embed-aspect-16-9 wp-has-aspect-ratio"} -->
+<figure class="wp-block-embed-youtube wp-block-embed is-type-video is-provider-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
+https://youtu.be/QN2oVMrWbcQ
+</div></figure>
+<!-- /wp:core-embed/youtube -->
