@@ -1,5 +1,5 @@
 # Settings Documentation
-## Remember to force close and restart the app to have changes applied!
+### ## Remember to force close and restart the app to have changes applied!
 
 ### General Options
 **Setting**|**Default Value**|**Description**
@@ -16,3 +16,14 @@ HeartBelt Name|Disabled|Heart Belt Name: select your heart rate belt if you have
 Use Miles unit in UI|Off|Toggle on to display distance in Miles, otherwise distance will be in Kilometers.
 Pause when App Starts|Off|By default, QZ will start a ride as soon as the app is started and connected to the bike. Toggle on to start the app in paused mode, requiring the user to manually start a ride.
 Continuous Moving|Off|?
+
+### Bike Options
+**Setting**|**Default Value**|**Description**
+-----|-----|-----
+Speed calculates on Power|Off|?
+Zwift Workout/Erg Mode|Off|?
+Zwift Resistance Offset:|4|Zwift Resistance Offset: Forget about gears. You need to get yourself into the mindset of being on a Fixie (single geared bike). You’re best thinking of this setting as your fixed, single gear. It’s like the gear you feel comfortable spinning on a flat with. This will differ depending on your strength and fitness, so you’ll want to play about with it. Note: this setting is only applicable for bikes supporting electronically controlled resistance.
+Zwift Resistance Gain:|1|Zwift Resistance Gain: This scales the resistance taken from your bike before reporting it to Zwift. Logically, the default is set to 1. But if you’re feeling a disconnect in speed between what you’re doing and what you’re seeing reflected on screen in Zwift then you may want to consider tweaking this. For example, a value of 1.25 will result in a 25% faster visual speed in Zwift, since this is determined by your resistance and cadence. It's worth mentioning this is technically “gaming” or cheating Zwift so you need to weigh up the importance you place on virtual simulation vs a real world simulation. Note: this setting is only applicable for bikes supporting electronically controlled resistance
+Zwift ERG Watt Up Filter:|0|?
+Zwift ERG Watt Down Filter:|0|?
+Resistance at Startup:|1|?
