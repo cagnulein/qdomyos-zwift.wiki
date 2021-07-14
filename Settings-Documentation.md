@@ -22,8 +22,52 @@ Continuous Moving|Off|?
 -----|-----|-----
 Speed calculates on Power|Off|?
 Zwift Workout/Erg Mode|Off|?
-Zwift Resistance Offset:|4|Zwift Resistance Offset: Forget about gears. You need to get yourself into the mindset of being on a Fixie (single geared bike). You’re best thinking of this setting as your fixed, single gear. It’s like the gear you feel comfortable spinning on a flat with. This will differ depending on your strength and fitness, so you’ll want to play about with it. Note: this setting is only applicable for bikes supporting electronically controlled resistance.
-Zwift Resistance Gain:|1|Zwift Resistance Gain: This scales the resistance taken from your bike before reporting it to Zwift. Logically, the default is set to 1. But if you’re feeling a disconnect in speed between what you’re doing and what you’re seeing reflected on screen in Zwift then you may want to consider tweaking this. For example, a value of 1.25 will result in a 25% faster visual speed in Zwift, since this is determined by your resistance and cadence. It's worth mentioning this is technically “gaming” or cheating Zwift so you need to weigh up the importance you place on virtual simulation vs a real world simulation. Note: this setting is only applicable for bikes supporting electronically controlled resistance
+Zwift Resistance Offset:|4|Zwift Resistance Offset: Forget about gears. You need to get yourself into the mindset of being on a Fixie (single geared bike). You’re best thinking of this setting as your fixed, single gear. It’s like the gear you feel comfortable spinning on a flat with. This will differ depending on your strength and fitness, so you’ll want to play about with it. _**Note:** this setting is only applicable for bikes supporting electronically controlled resistance._
+Zwift Resistance Gain:|1|Zwift Resistance Gain: This scales the resistance taken from your bike before reporting it to Zwift. Logically, the default is set to 1. But if you’re feeling a disconnect in speed between what you’re doing and what you’re seeing reflected on screen in Zwift then you may want to consider tweaking this. For example, a value of 1.25 will result in a 25% faster visual speed in Zwift, since this is determined by your resistance and cadence. It's worth mentioning this is technically “gaming” or cheating Zwift so you need to weigh up the importance you place on virtual simulation vs a real world simulation. _**Note:** this setting is only applicable for bikes supporting electronically controlled resistance_
 Zwift ERG Watt Up Filter:|0|?
 Zwift ERG Watt Down Filter:|0|?
 Resistance at Startup:|1|?
+
+### Ant+ Options (Only for some Android)
+**Setting**|**Default Value**|**Description**
+-----|-----|-----
+Ant+ Cadence|Off|?
+Ant+ Heart|Off|?
+
+### Tiles Options
+* Each tile has two options, an 'order index' and a toggle. Order Index is simply the order in which the tiles appear on the screen numbered from 0, where 0 is the first tile.
+* Remember to press OK on each tile option when making changes or else the changes won't be saved!
+
+**Setting**|**Default Value**|**Description**
+-----|-----|-----
+Speed|On|Toggle on to display speed in “Miles per Hour” or “Kilometers per Hour”.
+Inclination|On|(Treadmill Only) - Toggle on to display treadmill incline.
+Cadence|On|(Bike Only) - Toggle on to display bike pedal cadence in rpm.
+Elevation|On|(Treadmill Only) - Toggle on to display total elevation gain.
+Calories|On|Calories - Toggle on to see estimated calories burned during session.
+Odometer|On|Toggle on to see estimated distance traveled during session.
+Pace|On|(Treadmill Only) - Toggle on to see current pace per km or mile.
+Resistance|On|(Bike Only) - Toggle on to see resistance as broadcast by bike - for example value 1 - 32 for Echelon Brand Bikes.
+Watt|On|Toggle on to see an instantaneous display of the amount of power you are producing in Watts; in other words a measure of how hard you are working.
+Weight loss|On|?
+AVG Watt|On|Toggle on to see the average power produced for the duration of the session.
+FTP %|On|Toggle on to see an instantaneous display of the percentage of FTP and Power Zone (Z1 - Z7), refer to Power Zones.
+Heart|On|Toggle on to see real time heart rate display from separate heart rate strap, compatible fitness device, or Apple Watch.
+Fan|On|(Treadmill Only) - See and control built-in treadmill fan speed.
+Joules|On|Toggle on to see the cumulate power produced during the session. 1 Watt = 1 Joule/Second .
+Elapsed|On|Toggle on to see total time elapsed from beginning of session.
+Moving Time|On|?
+Peloton Offset|On|?
+Lap Elapsed|On|?
+Peloton Resistance|On|(Bike Only) - Toggle on to see resistance converted from bike brand resistance scale (i.e. Echelon 1-32) to Peloton resistance (1-100) so that riders can more easily follow instructors guidance.
+Target Resistance|On|(Bike Only) - Toggle on to see target resistance for the bike as asked for by the training program.
+Target Peloton Resistance|On|(Bike Only) - Toggle on to see target resistance for the bike as asked for by the training program based on Peloton resistance (1-100).
+Target Cadence|On|(Bike Only) - Toggle on to see target cadence as asked for by the training program.
+Target Power|On|(Bike Only) - Toggle on to see target power asked for by the training program.
+Target Power Zone|On|(Bike Only) - Toggle on to see target power zone as asked for by the training program.
+Watt/Kg|On|Toggle on to see the power to weight ratio.
+Gears|On|(Bike Only) - ?
+Time|On|Toggle on to see the current time.
+Strokes Count|On|?
+Strokes Length|On|?
+ | | 
