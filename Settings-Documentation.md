@@ -70,4 +70,67 @@ Gears|On|(Bike Only) - ?
 Time|On|Toggle on to see the current time.
 Strokes Count|On|?
 Strokes Length|On|?
- | | 
+
+### General UI Options
+|**Setting**|**Default Value**|**Description**|
+|---|---|---|
+| Top Bar Enabled | On | Toggle on to show the Bluetooth, Pause, Stop, and Lap buttons on top. |
+
+### Heart Rate Zone Options
+|**Setting**|**Default Value**|**Description**|
+|----------|---------------|-------------| 
+| Zone 1 % | 70            |             | 
+| Zone 2 % | 80            |             | 
+| Zone 3 % | 90            |             | 
+| Zone 4 % | 100           |             | 
+
+### Peloton Options
+|**Setting**|**Default Value**|**Description**|
+|------------------------------------------------|---------------|-------------| 
+| Username                                       | username      |             | 
+| Password                                       | *             |             | 
+| Difficulty                                     | lower         |             | 
+| PZP Username                                   | username      |             | 
+| PZP Password                                   | *             |             | 
+| Conversion Gain                                | 1             |             | 
+| Conversion Offset                              | 0             |             | 
+| Cycling Cadence Sensor (Peloton compatibility) | Off           |             | 
+| Run Cadence Sensor (Peloton compatibility)     | Off           |             | 
+| iOS Peloton Workaround                         | On            |             | 
+| Override HR Metric:                            | Heart Rate    |             | 
+
+### Training Program Options
+| Setting                         | Default Value | Description | 
+|---------------------------------|---------------|-------------| 
+| PID on Heart Zone               | Disabled      |             | 
+| Training Program Random Options | Off           |             | 
+
+### Domyos Treadmill Options
+| Setting                   | Default Value | Description | 
+|---------------------------|---------------|-------------| 
+| Speed/Inclination Buttons | Off           |             | 
+| Distance on Console       | On            |             | 
+
+### Inspire Bike Options
+| Setting                  | Default Value | Description | 
+|--------------------------|---------------|-------------| 
+| Advanced Peloton Formula | Off           |             | 
+
+### Hammer Racer Bike Options
+| Setting        | Default Value | Description | 
+|----------------|---------------|-------------| 
+| Enable Support | Off           |             | 
+
+### Toorx/iConsole Options
+| Setting                     | Default Value | Description | 
+|-----------------------------|---------------|-------------| 
+| TRX ROUTE KEY Compatibility | Off           |             | 
+| Toorx 3.0 Compatibility     | Off           |             | 
+| Toorx/iConsole Bike         | Off           |             | 
+| JLL IC400 Bike              | Off           |             | 
+
+### Yesoul Bike Options
+| Setting                    | Default Value | Description | 
+|----------------------------|---------------|-------------| 
+| Yesoul New Peloton Formula | Off           |             | 
+
