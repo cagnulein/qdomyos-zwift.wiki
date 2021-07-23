@@ -56,7 +56,7 @@ Heart|On|Toggle on to see real time heart rate display from separate heart rate 
 Fan|On|(Treadmill Only) - See and control built-in treadmill fan speed.
 Joules|On|Toggle on to see the cumulate power produced during the session. 1 Watt = 1 Joule/Second .
 Elapsed|On|Toggle on to see total time elapsed from beginning of session.
-Moving Time|On|?
+Moving Time|On|Toggle on to only count elapsed time when pedals are moving.
 Peloton Offset|On|?
 Lap Elapsed|On|?
 Peloton Resistance|On|(Bike Only) - Toggle on to see resistance converted from bike brand resistance scale (i.e. Echelon 1-32) to Peloton resistance (1-100) so that riders can more easily follow instructors guidance.
