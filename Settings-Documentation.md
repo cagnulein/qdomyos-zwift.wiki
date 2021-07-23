@@ -134,3 +134,93 @@ Strokes Length|On|?
 |----------------------------|---------------|-------------| 
 | Yesoul New Peloton Formula | Off           |             | 
 
+### Snode Bike Options
+|**Setting**|**Default Value**|**Description**|
+|------------|---------------|-------------| 
+| Snode Bike | Off           |             | 
+
+### Fitplus Bike Options
+|**Setting**|**Default Value**|**Description**|
+|---------------|---------------|-------------| 
+| Fit Plus Bike | Off           |             | 
+
+### Flywheel Bike Options
+|**Setting**|**Default Value**|**Description**|
+|----------------|---------------|-------------| 
+| Samples Filter | 2             |             | 
+
+### Domyos Bike Options
+|**Setting**|**Default Value**|**Description**|
+|----------------|---------------|-------------| 
+| Cadence Filter | 0             |             | 
+
+### Domyos Elliptical Options
+|**Setting**|**Default Value**|**Description**| 
+|-------------|---------------|-------------| 
+| Speed Ratio | 1             |             | 
+
+### Proform Bike Options
+|**Setting**|**Default Value**|**Description**|
+|-------------|---------------|-------------| 
+| Wheel Ratio | 0.33          |             | 
+
+### Fitshow Treadmill Options
+|**Setting**|**Default Value**|**Description**|
+|---------|---------------|-------------| 
+| User ID | 7213994       |             | 
+
+### M3i Bike Options
+|**Setting**|**Default Value**|**Description**|
+|--------------------------------|---------------|-------------| 
+| Use QT search on Android / iOS | Off           |             | 
+| Bike ID                        | 256           |             | 
+| Speed Buffer Size              | 90            |             | 
+| Use Kcal from the Bike         | On            |             | 
+
+### Advanced Settings
+|**Setting**|**Default Value**|**Description**|
+|----------------------------|---------------|-------------| 
+| Manual Device              | Disabled      |             | 
+| Watt Offset (only < 0)     | 0             |             | 
+| Watt Gain (max value 1.25) | 1             |             | 
+| Speed Offset               | 0             |             | 
+| Speed Gain                 | 1             |             | 
+| Strava Suffix Activity     | ?             |             | 
+
+### Cadence Sensor Options
+|**Setting**|**Default Value**|**Description**|
+|--------------------------|---------------|-------------| 
+| Cadense Sensor as a Bike | Off           |             | 
+| Cadence Sensor Options   | Disabled      |             | 
+| Wheel Ratio              | 0.33          |             | 
+
+### SmartSpin2k Options
+|**Setting**|**Default Value**|**Description**|
+|--------------------|---------------|-------------| 
+| SmartSpin2k device | Disabled      |             | 
+
+### Power from Heart Rate Options
+|**Setting**|**Default Value**|**Description**|
+|----------------|---------------|-------------| 
+| Session 1 Watt | 200           |             | 
+| Session 1 HR   | 150           |             | 
+| Session 2 Watt | 230           |             | 
+| Session 2 HR   | 170           |             | 
+
+
+### Experimental Features
+|**Setting**|**Default Value**|**Description**|
+|-----------------------------------|---------------|-------------| 
+| Relaxed Bluetooth for mad devices | Off           |             | 
+| Simulate Battery Service          | Off           |             | 
+| Virtual Device                    | On            |             | 
+| Virtual Heart Only                | Off           |             | 
+| Virtual Echelon                   | Off           |             | 
+| Zwift Force Resistance            | Off           |             | 
+| Bike Power Sensor                 | Off           |             | 
+| Template Settings                 |               |             | 
+| qz (TcpClient)                    | Off           |             | 
+| vlc (TcpClient)                   | Off           |             | 
+| QZWS (WebServer)                  | Off           |             | 
+| Android WakeLock                  | On            |             | 
+| Debug Log                         | Off           |             | 
