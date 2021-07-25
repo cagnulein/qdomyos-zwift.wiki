@@ -11,11 +11,11 @@ FTP Value|?|Enter user FTP Value - for more information visit: Peloton Power Zo
 Email|Blank|Enter an email address here to receive an automated email with end of ride stats and graphs attached.
 Heart Rate Options| | 
 Heart Rate service outside FTMS|Off|Heart Rate Service Outside FTMS: For iOS Users and Android Users using Android v9.0 or older, this setting enables the qDomyos App to create a new bluetooth service for the heart rate instead of adding it to FTMS. In short: If you are not using Android v10.0+ and you use qDomyos with zwift, leave it enabled, in all the other cases, disable it.
-Disable HRM from Machinery|Off|?
+Disable HRM from Machinery|Off|Some machinery have an integrated HRM. Some of them are completely shit :D (Domyos treadmill for example). So this option, if enabled, will give you the opportunity to disable the reading and you can use an external one
 HeartBelt Name|Disabled|Heart Belt Name: select your heart rate belt if you have one or leave it to disabled if you don’t have any. If your heart rate will not appear, just click the “REFRESH DEVICES LIST” button and wait 10-20 seconds and check again the combo list. <br />_**Note:**_ Apple Watch users should leave this setting disabled.
 Use Miles unit in UI|Off|Toggle on to display distance in Miles, otherwise distance will be in Kilometers.
 Pause when App Starts|Off|By default, QZ will start a ride as soon as the app is started and connected to the bike. Toggle on to start the app in paused mode, requiring the user to manually start a ride.
-Continuous Moving|Off|?
+Continuous Moving|Off|This option is useful when you will do a Bootcamp workout: in this way the timer will keep counting even if your cadence is 0.
 
 ### Bike Options
 |**Setting**|**Default Value**|**Description**|
