@@ -37,7 +37,7 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
-<p><strong>NOTE: Each time you make a change in the settings menu, you must close the app completely and reopen it in order for the changes to take effect. Each time the app restarts, it will retain the settings from the previous session.&nbsp;</strong></p>
+<p><strong>NOTE: Each time you make a change in the settings menu, you must click OK to set the change. When you are done making changes, close the app completely (quit the app) and reopen it in order for the changes to take effect. Each time the app restarts, it will retain the settings from the previous session.&nbsp;</strong></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
