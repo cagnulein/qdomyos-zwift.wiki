@@ -16,4 +16,4 @@
 |---|---|---|---|---|---|---|---|
 |Domyos|Intense Run|Yes|Yes|Yes|Yes|Yes||
 |Domyos|T900c|Yes|Yes|Yes|Yes|Yes||
-|Toorx|TRX Route Key|Yes|Yes|Yes|Yes|Yes||
+|Toorx|TRX Route Key|Yes|Yes|Yes|Yes|Yes||HRM is not well handled from the bike to QZ. Best is to connect directly an HRM device to QZ
