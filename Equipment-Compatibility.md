@@ -8,7 +8,7 @@
 |Echelon|EX-3|Yes|Yes|Yes|Yes|Yes|Yes||
 |Echelon|EX-5 / EX-5S|Yes|Yes|Yes|Yes|Yes|Yes||
 |Echelon|EX-7s|Yes|Yes|Yes|Yes|Yes|Yes||
-|Hammer|Sole B94|Yes|Yes|Yes|No|Yes|Yes||
+|Hammer|Sole B94|Yes|Yes|Yes|Yes|No|Yes||
 
 # Treadmill Compatibility Table
 
