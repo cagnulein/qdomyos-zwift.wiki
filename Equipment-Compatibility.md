@@ -17,3 +17,10 @@
 |Domyos|Intense Run|Yes|Yes|Yes|Yes|Yes||
 |Domyos|T900c|Yes|Yes|Yes|Yes|Yes||
 |Toorx|TRX Route Key|Yes|Yes|Yes|Yes|Yes||
+
+# Rower Compatibility Table (DRAFT)
+
+|Make|Model|Supported|Speed|HRM|Incline Control|Speed Control|Notes|
+|---|---|---|---|---|---|---|---|
+|Waterrower|??|?|?|?|?|?||
+|Concept 2|PM5|?|?|?|?|?||
