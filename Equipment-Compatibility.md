@@ -8,7 +8,7 @@
 |Echelon|EX-3|Yes|Yes|Yes|Yes|Yes|Yes||
 |Echelon|EX-5 / EX-5S|Yes|Yes|Yes|Yes|Yes|Yes||
 |Echelon|EX-7s|Yes|Yes|Yes|Yes|Yes|Yes||
-|Hammer|Sole B94|Yes|Yes|Yes|Yes|No|Yes||
+|Hammer|Sole B94|Yes|Yes|Yes|Yes|No|Yes|HRM is not well handled from the bike to QZ. Best is to connect directly an HRM device to QZ|
 
 # Treadmill Compatibility Table
 
@@ -16,4 +16,4 @@
 |---|---|---|---|---|---|---|---|
 |Domyos|Intense Run|Yes|Yes|Yes|Yes|Yes||
 |Domyos|T900c|Yes|Yes|Yes|Yes|Yes||
-|Toorx|TRX Route Key|Yes|Yes|Yes|Yes|Yes||HRM is not well handled from the bike to QZ. Best is to connect directly an HRM device to QZ
+|Toorx|TRX Route Key|Yes|Yes|Yes|Yes|Yes||
