@@ -32,5 +32,5 @@
 
 |Make|Model|Supported|Pace|Stroke Rate|Power|HRM|Notes|
 |---|---|---|---|---|---|---|---|
-|Waterrower|Requires SmartRow Erg|Yes|Yes|Yes|?|X||
+|Waterrower|w/ SmartRow Erg|Yes|Yes|Yes|Yes|X||
 |Concept 2|PM5|?|?|?|?|?||
