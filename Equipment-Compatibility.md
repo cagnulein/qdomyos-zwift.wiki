@@ -4,7 +4,8 @@
 |---|---|---|---|---|---|---|---|---|
 |Echelon|EX-15 / Sport|Yes/See Notes|Yes|Yes|Yes|Yes|No/See Notes|Auto Resistance can be added with 3rd party hardware.|
 |Echelon|EX-3|Yes|Yes|Yes|Yes|Yes|Yes||
-|Echelon|EX-5 / EX-5S|Yes|Yes|Yes|Yes|Yes|Yes||
+|Echelon|EX-4s|Yes|Yes|Yes|Yes|Yes|Yes||
+|Echelon|EX-5 / EX-5s|Yes|Yes|Yes|Yes|Yes|Yes||
 |Echelon|EX-7s|Yes|Yes|Yes|Yes|Yes|Yes||
 |Proform|Studio|Yes|Yes|Yes|Yes|Yes|Yes||
 |Hammer|Sole B94|Yes|Yes|Yes|Yes|No|Yes|HRM is not well handled from the bike to QZ. Best is to connect directly an HRM device to QZ|
