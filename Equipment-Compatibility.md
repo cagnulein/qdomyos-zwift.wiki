@@ -20,6 +20,7 @@
 |Domyos|T540c|Yes|Yes|Yes|Yes|Yes||
 |Pro-form|Sport 7.0C|Yes|Yes|Yes|No|No||
 |Toorx|TRX Route Key|Yes|Yes|Yes|Yes|Yes||
+|Kingsmith|K12|Yes|Yes|n/a|n/a|Yes||
 
 # Rower Compatibility Table (DRAFT)
 
