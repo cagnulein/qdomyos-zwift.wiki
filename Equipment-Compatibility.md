@@ -30,7 +30,7 @@
 
 # Rower Compatibility Table (DRAFT)
 
-|Make|Model|Supported|Speed|HRM|Incline Control|Speed Control|Notes|
+|Make|Model|Supported|Pace|Stroke Rate|Power|HRM|Notes|
 |---|---|---|---|---|---|---|---|
-|Waterrower|??|?|?|?|?|?||
+|Waterrower|Requires SmartRow Erg|Yes|Yes|Yes|?|X||
 |Concept 2|PM5|?|?|?|?|?||
