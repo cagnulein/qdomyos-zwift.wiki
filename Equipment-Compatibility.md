@@ -16,6 +16,7 @@
 |---|---|---|---|---|---|---|---|
 |Domyos|Intense Run|Yes|Yes|Yes|Yes|Yes||
 |Domyos|T900c|Yes|Yes|Yes|Yes|Yes||
+|Domyos|T540c|Yes|Yes|Yes|Yes|Yes||
 |Pro-form|Sport 7.0C|Yes|Yes|Yes|No|No||
 |Toorx|TRX Route Key|Yes|Yes|Yes|Yes|Yes||
 
