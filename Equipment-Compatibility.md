@@ -22,6 +22,12 @@
 |Toorx|TRX Route Key|Yes|Yes|Yes|Yes|Yes||
 |Kingsmith|K12|Yes|Yes|n/a|n/a|Yes||
 
+# Elliptical Compatibility Table (DRAFT)
+
+|Make|Model|Supported|Speed|HRM|Incline Control|Resistance Control|Notes|
+|---|---|---|---|---|---|---|---|
+|Domyos|E-Energy|X|X|X|X|X||
+
 # Rower Compatibility Table (DRAFT)
 
 |Make|Model|Supported|Speed|HRM|Incline Control|Speed Control|Notes|
