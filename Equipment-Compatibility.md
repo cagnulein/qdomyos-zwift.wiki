@@ -10,7 +10,7 @@
 |Proform|Studio|Yes|Yes|Yes|Yes|Yes|Yes||
 |Hammer|Sole B94|Yes|Yes|Yes|Yes|No|Yes|HRM is not well handled from the bike to QZ. Best is to connect directly an HRM device to QZ|
 |Hammer|Cardio Motion BT|Yes|Yes|Yes|Yes|No|Yes||
-|Toorx|SRX 500|Yes|Yes|Yes|Yes|Yes|Yes|Yes|HRM is not well handled from the bike to QZ. Best is to connect directly an HRM device to QZ. Also, since the bike does not have a real power meter, the watts are overestimated||
+|Toorx|SRX 500|Yes|Yes|Yes|Yes|Yes|Yes|HRM is not well handled from the bike to QZ. Best is to connect directly an HRM device to QZ. Also, since the bike does not have a real power meter, the watts are overestimated||
 
 # Treadmill Compatibility Table
 
