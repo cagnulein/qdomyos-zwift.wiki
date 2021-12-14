@@ -8,6 +8,7 @@
 |Echelon|EX-7s|Yes|Yes|Yes|Yes|Yes|Yes||
 |Proform|Studio|Yes|Yes|Yes|Yes|Yes|Yes||
 |Hammer|Sole B94|Yes|Yes|Yes|Yes|No|Yes|HRM is not well handled from the bike to QZ. Best is to connect directly an HRM device to QZ|
+|Hammer|Cardio Motion BT|Yes|Yes|Yes|Yes|No|Yes||
 
 # Treadmill Compatibility Table
 
