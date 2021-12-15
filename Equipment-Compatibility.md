@@ -2,6 +2,7 @@
 
 |Make|Model|Supported|Speed|Cadence|Power|HRM|Auto Resistance|Notes|
 |---|---|---|---|---|---|---|---|---|
+|Chrono|?|Yes|Yes|Yes|Yes|No|No||
 |Echelon|EX-15 / Sport|Yes/See Notes|Yes|Yes|Yes|Yes|No/See Notes|Auto Resistance can be added with 3rd party hardware.|
 |Echelon|EX-3|Yes|Yes|Yes|Yes|Yes|Yes||
 |Echelon|EX-4s|Yes|Yes|Yes|Yes|Yes|Yes||
@@ -21,6 +22,7 @@
 |Domyos|Intense Run|Yes|Yes|Yes|Yes|Yes||
 |Domyos|T900c|Yes|Yes|Yes|Yes|Yes||
 |Domyos|T540c|Yes|Yes|Yes|Yes|Yes||
+|Echelon|Stride|Yes|Yes|Yes|No|No|Probably we can controll the speed and the incline|
 |Horizon|7.0AT|Yes|Yes|Yes|No|No||
 |Pro-form|Sport 7.0C|Yes|Yes|Yes|No|No||
 |Toorx|TRX Route Key|Yes|Yes|Yes|Yes|Yes||
@@ -36,5 +38,6 @@
 
 |Make|Model|Supported|Pace|Stroke Rate|Power|HRM|Notes|
 |---|---|---|---|---|---|---|---|
+|Echelon|Rower|Yes|Yes|?|?|?||
+|Concept 2|PM5|Yes|Yes|?|?|?||
 |Waterrower|w/ SmartRow Erg|Yes|Yes|Yes|Yes|n/a||
-|Concept 2|PM5|?|?|?|?|?||
