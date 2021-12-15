@@ -2,6 +2,7 @@
 
 |Make|Model|Supported|Speed|Cadence|Power|HRM|Auto Resistance|Notes|
 |---|---|---|---|---|---|---|---|---|
+|Bowflex|All|Yes|Yes|Yes|Yes|Yes|No/See Notes|Auto Resistance can be added with 3rd party hardware.|
 |Chrono|?|Yes|Yes|Yes|Yes|No|No||
 |Echelon|EX-15 / Sport|Yes/See Notes|Yes|Yes|Yes|Yes|No/See Notes|Auto Resistance can be added with 3rd party hardware.|
 |Echelon|EX-3|Yes|Yes|Yes|Yes|Yes|Yes||
@@ -12,11 +13,24 @@
 |Flywheel|?|Yes|Yes|Yes|Yes|No|No||
 |Iconcept|?|Yes|Yes|Yes|No|No|Yes||
 |Inspire|IC1.5|Yes|Yes|Yes|Yes|?|No||
+|Keiser|m3i|Yes|Yes|Yes|Yes|Yes|No|Also without the converter!|
 |Horizon|GR7|Yes|Yes|Yes|Yes|?|Not yet||
+|MCF|?|Yes|Yes|Yes|Yes|No|No||
+|NPE|?|Yes|Yes|Yes|Yes|No|No||
+|Pafers|?|Yes|Yes|Yes|Yes|No|Yes||
 |Proform|TDF Studio / TDF 1.0|Yes|Yes|Yes|Yes|Yes|Yes*|* bike resistance adjusts based on incline, bike incline auto-adjusts based on Zwift incline data|
 |Hammer|Sole B94|Yes|Yes|Yes|Yes|No|Yes|HRM is not well handled from the bike to QZ. Best is to connect directly an HRM device to QZ|
 |Hammer|Cardio Motion BT|Yes|Yes|Yes|Yes|No|Yes||
+|Renpho|?|Yes|Yes|Yes|Yes|?|Yes||
+|Schwinn|All|Yes|Yes|Yes|Yes|?|No/See Notes|Auto Resistance can be added with 3rd party hardware.|
+|Skandika|?|Yes|Yes|Yes|Yes|No|No||
+|Snode|?|Yes|Yes|Yes|Yes|?|No||
+|Sportplus|?|Yes|Yes|Yes|Yes|?|No||
+|Sporttech|?|Yes|Yes|Yes|Yes|Yes|No||
+|Stages|?|Yes|Yes|Yes|Yes|?|No||
+|Tacx|NEO2|Yes|Yes|Yes|Yes|No|Yes||
 |Toorx|SRX 500|Yes|Yes|Yes|Yes|Yes|Yes|HRM is not well handled from the bike to QZ. Best is to connect directly an HRM device to QZ. Also, since the bike does not have a real power meter, the watts are overestimated||
+|Yesoul|?|Yes|Yes|Yes|Yes|No|No||
 
 # Treadmill Compatibility Table
 
@@ -35,12 +49,19 @@
 |Pro-form|Sport 7.0C|Yes|Yes|Yes|No|No||
 |Toorx|TRX Route Key|Yes|Yes|Yes|Yes|Yes||
 |Kingsmith|K12|Yes|Yes|n/a|n/a|Yes||
+|Kingsmith|R1 Pro|Yes|Yes|Yes|Yes|Yes||
+|Kingsmith|R2|Yes|Yes|Yes|Yes|Yes||
+|Shuaa5|?|Yes|Yes|Yes|Yes|Yes||
+|Sole|F80|Yes|Yes|Yes|Yes|Yes||
+|Spirit|?|Yes|Yes|Yes|Yes|Yes||
+|Technogym|Myrun|Yes|Yes|Yes|Not yet|Not yet||
 
 # Elliptical Compatibility Table (DRAFT)
 
 |Make|Model|Supported|Speed|HRM|Incline Control|Resistance Control|Notes|
 |---|---|---|---|---|---|---|---|
 |Domyos|E-Energy|X|X|X|X|X||
+|Sole|?|X|X|X|X|X||
 
 # Rower Compatibility Table (DRAFT)
 
