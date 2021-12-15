@@ -17,6 +17,7 @@
 
 |Make|Model|Supported|Speed|HRM|Incline Control|Speed Control|Notes|
 |---|---|---|---|---|---|---|---|
+|Activio|?|Yes|Yes|Yes|Yes|Yes||
 |Domyos|Intense Run|Yes|Yes|Yes|Yes|Yes||
 |Domyos|T900c|Yes|Yes|Yes|Yes|Yes||
 |Domyos|T540c|Yes|Yes|Yes|Yes|Yes||
