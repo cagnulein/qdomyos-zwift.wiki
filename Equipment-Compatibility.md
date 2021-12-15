@@ -7,7 +7,7 @@
 |Echelon|EX-4s|Yes|Yes|Yes|Yes|Yes|Yes||
 |Echelon|EX-5 / EX-5s|Yes|Yes|Yes|Yes|Yes|Yes||
 |Echelon|EX-7s|Yes|Yes|Yes|Yes|Yes|Yes||
-|Proform|Studio|Yes|Yes|Yes|Yes|Yes|Yes||
+|Proform|TDF Studio|Yes|Yes|Yes|Yes|Yes|Yes*|* bike resistance adjusts based on incline, bike incline auto-adjusts based on Zwift incline data. TDF 1.0 likely also supported|
 |Hammer|Sole B94|Yes|Yes|Yes|Yes|No|Yes|HRM is not well handled from the bike to QZ. Best is to connect directly an HRM device to QZ|
 |Hammer|Cardio Motion BT|Yes|Yes|Yes|Yes|No|Yes||
 |Toorx|SRX 500|Yes|Yes|Yes|Yes|Yes|Yes|HRM is not well handled from the bike to QZ. Best is to connect directly an HRM device to QZ. Also, since the bike does not have a real power meter, the watts are overestimated||
