@@ -30,6 +30,7 @@
 |Stages|?|Yes|Yes|Yes|Yes|?|No||
 |Tacx|NEO2|Yes|Yes|Yes|Yes|No|Yes||
 |Toorx|SRX 500|Yes|Yes|Yes|Yes|Yes|Yes|HRM is not well handled from the bike to QZ. Best is to connect directly an HRM device to QZ. Also, since the bike does not have a real power meter, the watts are overestimated||
+|Yesoul|M1 Pro|Yes|Yes|Yes|Yes|No|No||
 |Yesoul|?|Yes|Yes|Yes|Yes|No|No||
 
 # Treadmill Compatibility Table
