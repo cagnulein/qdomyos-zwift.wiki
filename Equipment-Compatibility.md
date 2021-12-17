@@ -38,7 +38,7 @@
 |Make|Model|Supported|Speed|HRM|Incline Control|Speed Control|Notes|
 |---|---|---|---|---|---|---|---|
 |Activio|?|Yes|Yes|Yes|Yes|Yes||
-|Bodytone|?|Not yet|?|?|?|?||
+|Bodytone|DT21|Yes|Yes|Yes|Yes|Yes||
 |Cadenza|?|Not yet|?|?|?|?||
 |Domyos|Intense Run|Yes|Yes|Yes|Yes|Yes||
 |Domyos|T900c|Yes|Yes|Yes|Yes|Yes||
