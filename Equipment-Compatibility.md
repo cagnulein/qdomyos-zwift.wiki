@@ -46,7 +46,9 @@
 |ESLinker|?|Not yet|?|?|?|?||
 |Echelon|Stride|Yes|Yes|Yes|No|No|Probably we can controll the speed and the incline|
 |Fitshow|?|Yes|Yes|Yes|Yes|Yes||
+|Healthrider|H70t|Yes|Yes|Yes|Yes|Yes||
 |Horizon|7.0AT|Yes|Yes|Yes|No|No||
+|NordicTrack|T6.5S|Yes|Yes|Yes|Yes|Yes||
 |Pro-form|Sport 7.0C|Yes|Yes|Yes|No|No||
 |Toorx|TRX Route Key|Yes|Yes|Yes|Yes|Yes||
 |Kingsmith|K12|Yes|Yes|n/a|n/a|Yes||
