@@ -56,7 +56,8 @@
 |Kingsmith|R1 Pro|Yes|Yes|Yes|Yes|Yes||
 |Kingsmith|R2|Yes|Yes|Yes|Yes|Yes||
 |Shuaa5|?|Yes|Yes|Yes|Yes|Yes||
-|Sole|F80|Yes|Yes|Yes|Yes|Yes||
+|Sole|F80|Yes|Yes|Yes|Yes|Yes|With the Inclination (Experimental) setting ON|
+|Sole|F85|Yes|Yes|Yes|?|?|With the Inclination (Experimental) setting OFF|
 |Spirit|?|Yes|Yes|Yes|Yes|Yes||
 |Technogym|Myrun|Yes|Yes|Yes|Not yet|Not yet||
 
