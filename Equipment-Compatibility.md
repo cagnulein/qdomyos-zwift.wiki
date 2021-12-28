@@ -19,6 +19,7 @@
 |NPE|?|Yes|Yes|Yes|Yes|No|No||
 |Pafers|?|Yes|Yes|Yes|Yes|No|Yes||
 |Proform|Carbon CX|Yes|Yes|Yes|Yes|?|?||
+|Proform|CSX325 exercise recumbent|Yes|Yes|Yes|Yes|?|?||
 |Proform|TDF Studio / TDF 1.0|Yes|Yes|Yes|Yes|Yes|Yes*|* bike resistance adjusts based on incline, bike incline auto-adjusts based on Zwift incline data|
 |Hammer|Sole B94|Yes|Yes|Yes|Yes|No|Yes|HRM is not well handled from the bike to QZ. Best is to connect directly an HRM device to QZ|
 |Hammer|Cardio Motion BT|Yes|Yes|Yes|Yes|No|Yes||
