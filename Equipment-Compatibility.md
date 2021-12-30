@@ -9,6 +9,7 @@
 |Echelon|EX-4s|Yes|Yes|Yes|Yes|Yes|Yes||
 |Echelon|EX-5 / EX-5s|Yes|Yes|Yes|Yes|Yes|Yes||
 |Echelon|EX-7s|Yes|Yes|Yes|Yes|Yes|Yes||
+|Favero|Assioma Uno and Duo Power Meter Pedals|Yes|Yes|Yes|Yes|No|No||
 |Fitplus|?|Yes|Yes|Yes|No|No|No||
 |Flywheel|?|Yes|Yes|Yes|Yes|No|No||
 |Iconcept|?|Yes|Yes|Yes|No|No|Yes||
