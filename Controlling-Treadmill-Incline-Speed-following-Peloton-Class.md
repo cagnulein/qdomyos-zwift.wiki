@@ -21,8 +21,9 @@ Troubleshooting:
 2. Do not pause or stop the Horizon treadmill during a run or it will lose its connection to QZ, which will then stop capturing metrics. Instead, if you have to pause then run, press Pause on QZ, press Pause on Peloton app, set treadmill at lowest speed (.5 mph), step off and leave it running. When you return, press Start on QZ and press play on Peloton and your activities should continue right where you left off. 
 Tiles and setting to display and use Incline/Speed Control:
 
+![](https://github.com/cagnulein/qdomyos-zwift/blob/master/docs/wiki/peloton_treadmill_speed_inclination/270917171_10159481395852752_4299557107268806800_n.jpeg)
+
 ![](https://github.com/cagnulein/qdomyos-zwift/blob/master/docs/wiki/peloton_treadmill_speed_inclination/270039620_10159481395892752_8191141084283659230_n.jpeg)
 ![](https://github.com/cagnulein/qdomyos-zwift/blob/master/docs/wiki/peloton_treadmill_speed_inclination/270200130_10159481396077752_743328923918095843_n.jpeg)
-![](https://github.com/cagnulein/qdomyos-zwift/blob/master/docs/wiki/peloton_treadmill_speed_inclination/270917171_10159481395852752_4299557107268806800_n.jpeg)
 ![](https://github.com/cagnulein/qdomyos-zwift/blob/master/docs/wiki/peloton_treadmill_speed_inclination/271011767_10159481395932752_461689385584087568_n.jpeg)
 ![](https://github.com/cagnulein/qdomyos-zwift/blob/master/docs/wiki/peloton_treadmill_speed_inclination/271191758_10159481395992752_715209407323629938_n.jpeg)
