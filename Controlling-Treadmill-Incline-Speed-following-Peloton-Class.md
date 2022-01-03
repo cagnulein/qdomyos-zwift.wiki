@@ -23,6 +23,7 @@ Workout:
 Troubleshooting:
 1. If you have trouble connecting QZ to the treadmill it may be because the treadmill’s bluetooth has connected to another tablet or phone nearby. It can only connect to one tablet or phone. So turn off the bluetooth on the device you aren’t using QZ on before trying to connect to the treadmill. On the Horizon, there is a blue light indicating its Bluetooth has connected. You may have to turn off the treadmill, turn off Bluetooth on the device you don’t want the treadmill to connect to, then turn on the treadmill, open QZ and wait for it to show tiles and then a minute later, show treadmill speed. 
 2. Do not pause or stop the Horizon treadmill during a run or it will lose its connection to QZ, which will then stop capturing metrics. Instead, if you have to pause then run, press Pause on QZ, press Pause on Peloton app, set treadmill at lowest speed (.5 mph), step off and leave it running. When you return, press Start on QZ and press play on Peloton and your activities should continue right where you left off. 
+
 Tiles and setting to display and use Incline/Speed Control:
 
 ![](https://github.com/cagnulein/qdomyos-zwift/blob/master/docs/wiki/peloton_treadmill_speed_inclination/270917171_10159481395852752_4299557107268806800_n.jpeg)
