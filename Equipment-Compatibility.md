@@ -3,6 +3,7 @@
 |Make|Model|Supported|Speed|Cadence|Power|HRM|Auto Resistance|Notes|
 |---|---|---|---|---|---|---|---|---|
 |Bowflex|All|Yes|Yes|Yes|Yes|Yes|No/See Notes|Auto Resistance can be added with 3rd party hardware.|
+|Casall|EB600|Yes|Yes|Yes|Yes|Yes|Yes|every thing is supported but you need to connect additional hart rate monitor to make it work with IOS|
 |Chrono|?|Yes|Yes|Yes|Yes|No|No||
 |Echelon|EX-15 / Sport|Yes/See Notes|Yes|Yes|Yes|Yes|No/See Notes|Auto Resistance can be added with 3rd party hardware.|
 |Echelon|EX-3|Yes|Yes|Yes|Yes|Yes|Yes||
