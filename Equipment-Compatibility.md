@@ -2,6 +2,7 @@
 
 |Make|Model|Supported|Speed|Cadence|Power|HRM|Auto Resistance|Notes|
 |---|---|---|---|---|---|---|---|---|
+|Abilica|Voyage BT|Yes|Yes|Yes|?|?|No||
 |Bowflex|All|Yes|Yes|Yes|Yes|Yes|No/See Notes|Auto Resistance can be added with 3rd party hardware.|
 |BH|I-Airmag|Yes|Yes|Yes|No|Yes|No||
 |Casall|EB600|Yes|Yes|Yes|Yes|Yes|Yes|every thing is supported but you need to connect additional hart rate monitor to make it work with IOS|
