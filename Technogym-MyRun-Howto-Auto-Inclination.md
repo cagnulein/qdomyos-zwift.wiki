@@ -9,7 +9,7 @@ Needed:
 1. Android/iOS Device, AppleTV, PC or Mac with Zwift
 1. Created and joined Zwift Run Meetup (Create Meetup with Zwift Companion App - Events)
 
-Do next steps some minutes (min. 3 Minutes) before Run Meetup starts.
+Do next steps some minutes (min. 3 minutes) before Run Meetup starts.
 
 Starting MyRun with QZ:
 1. MyRun is powered on.
