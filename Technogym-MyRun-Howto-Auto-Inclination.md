@@ -5,7 +5,7 @@ So, to perform a Run with auto-incline (via QZ), you must first create a Run Mee
 
 Remember
 > Doing a Workout in a Meetup is possible, but most workouts use a 0% inclination - no matter what the inclination of the current section is.<br>
-The best use of Auto-incline is in Free-Run Meetup's. 
+The best use of QZ (Auto-incline) is in Free-Run Meetup's. 
 
 Needed: 
 1. MyRun treadmill
