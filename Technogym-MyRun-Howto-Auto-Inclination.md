@@ -1,7 +1,11 @@
 General
 > Zwift currently does not send commands to a treadmill in Run mode. If, on the other hand, the Ride mode is used, Zwift sends commands to the training device. If you switch to a Run Meetup during a Ride session, Zwift continues sending the incline to the training device, among other things.
-QZ takes advantage of this fact.
+QZ takes advantage of this fact.<br>
 So, to perform a Run with auto-incline (via QZ), you must first create a Run Meetup (contaning your desired route and start time), then start a Ride and join your Run Meetup.
+
+Remember
+> Doing a Workout in a Meetup is possible, but most workouts use a 0% inclination - no matter what the inclination of the current section is.<br>
+The best use of Auto-incline is in Free-Run Meetup's. 
 
 Needed: 
 1. MyRun treadmill
