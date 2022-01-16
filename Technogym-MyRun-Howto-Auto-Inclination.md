@@ -28,6 +28,6 @@ Starting Zwift Run on Zwift device:
 1. Start any route
 1. Bike should now slowly move and incline may rise
 1. Join your Run Meetup
-1. When you are in your Run Meetup goto Menu and connect your speed of your MyRun treadmill with your QZ device
+1. When you are in your Run Meetup goto Menu and connect speed of your MyRun treadmill with your QZ device
 1. Done
 1. Now wait for Meetup begin...
