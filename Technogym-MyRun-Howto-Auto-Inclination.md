@@ -8,7 +8,7 @@ Remember
 The best use of QZ (Auto-incline) is in Free-Run Meetup's. 
 
 Needed: 
-1. MyRun treadmill (MyRun Firmware BA30.30-CA30.12 tested)
+1. MyRun treadmill (tested with MyRun Firmware BA30.30-CA30.12)
 1. Android/iOS Device with QZ
 1. Android/iOS Device, AppleTV, PC or Mac with Zwift
 1. Created and joined Zwift Run Meetup (Create Meetup with Zwift Companion App - Events)
