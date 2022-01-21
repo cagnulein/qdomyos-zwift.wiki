@@ -1,3 +1,6 @@
+Reference:
+https://youtu.be/q7OtkN9EjtU
+
 General
 > Zwift currently does not send commands to a treadmill in Run mode. If, on the other hand, the Ride mode is used, Zwift sends commands to the training device. If you switch to a Run Meetup during a Ride session, Zwift continues sending the incline to the training device, among other things.
 QZ takes advantage of this fact.<br>
