@@ -46,6 +46,7 @@
 |Make|Model|Supported|Speed|HRM|Incline Control|Speed Control|Notes|
 |---|---|---|---|---|---|---|---|
 |Activio|?|Yes|Yes|Yes|Yes|Yes||
+|BH|i.Boxster|Yes|Yes|?|Yes|Yes||
 |Bodytone|DT21|Yes|Yes|Yes|Yes|Yes||
 |Cadenza|?|Not yet|?|?|?|?||
 |Domyos|Intense Run|Yes|Yes|Yes|Yes|Yes||
