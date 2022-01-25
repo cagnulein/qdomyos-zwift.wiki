@@ -6,7 +6,8 @@ In the QZ app in "Bike Settings"you have to TURN OFF "Zwift Workout/Erg Mode" ot
 
 There are two settings profiles for "Video" Virtual Rides and for "Structured Workouts"
 
-QZ app "Bike Settings" for "Video" Virtual Rides: Along with Zwift Workout/Erg Mode turned off, you need to set the "Zwift Resistance Offset" to "16" and the "Zwift Resistance Gain" to "0.32 ". The other options of " Zwift Erg Up Filter" and Zwift Erg Down Filter" can be both set as 10, just like for Zwift, but I'm not sure that it impacts anything. The final setting of "Resistance at Start-up" is whatever resistance level the user wants to start with, but it will have no bearing on the actual exercise program.
+QZ app "Bike Settings" for "Video" Virtual Rides: Along with Zwift Workout/Erg Mode turned off, you need to set the "Zwift Resistance Offset" to "16" and the "Zwift Resistance Gain" to "0.65". The other options of "
+Zwift Erg Up Filter" and Zwift Erg Down Filter" can be both set as 10, just like for Zwift, but I'm not sure that it impacts anything. The final setting of "Resistance at Start-up" is whatever resistance level the user wants to start with, but it will have no bearing on the actual exercise program.
 
 QZ app "Bike Settings" for "Structured Workouts" : Along with Zwift Workout/Erg Mode turned off, you need to set the "Zwift Resistance Offset" to "0" and the "Zwift Resistance Gain" to "0.08" . The other options of " Zwift Erg Up Filter" and Zwift Erg Down Filter" can be both set as 10, just like for Zwift, but I'm not sure that it impacts anything. The final setting of "Resistance at Start-up" is whatever resistance level the user wants to start with, but it will have no bearing on the actual exercise program.
 
