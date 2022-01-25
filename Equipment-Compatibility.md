@@ -37,6 +37,7 @@
 |Stages|?|Yes|Yes|Yes|Yes|?|No||
 |Tacx|NEO2|Yes|Yes|Yes|Yes|No|Yes||
 |Toorx|SRX 500|Yes|Yes|Yes|Yes|Yes|Yes|HRM is not well handled from the bike to QZ. Best is to connect directly an HRM device to QZ. Also, since the bike does not have a real power meter, the watts are overestimated||
+|Virtufit|etappe 2.0i|Yes|Yes|Yes|Yes|No|Yes||
 |Virtufit|iconsole HRT 2.1|Yes|Yes|Yes|Yes|Yes|Yes|every thing is supported but you need to connect additional hart rate monitor to make it work with IOS|
 |Yesoul|M1 Pro|Yes|Yes|Yes|Yes|No|No||
 |Yesoul|?|Yes|Yes|Yes|Yes|No|No||
