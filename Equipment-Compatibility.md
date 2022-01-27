@@ -2,6 +2,7 @@
 
 |Make|Model|Supported|Speed|Cadence|Power|HRM|Auto Resistance|Notes|
 |---|---|---|---|---|---|---|---|---|
+|Abilica|Stream UB VIII|Yes|Yes|Yes|Yes|?|?||
 |Abilica|Voyage BT|Yes|Yes|Yes|?|?|?||
 |Bowflex|All|Yes|Yes|Yes|Yes|Yes|No/See Notes|Auto Resistance can be added with 3rd party hardware.|
 |BH|I-Airmag|Yes|Yes|Yes|No|Yes|No||
