@@ -10,6 +10,11 @@ Remember
 > Doing a Workout in a Meetup is possible, but most workouts use a 0% inclination - no matter what the inclination of the current section is.<br>
 The best use of QZ (Auto-incline) is in Free-Run Meetup's. 
 
+Some information about the cadence supported by MyRun
+> Info from Technogym Italy, Cadence is displayed correctly up to 9 km/h.<br>
+ Best Regards<br>
+ Technical Call Center Dept
+
 Needed: 
 1. MyRun treadmill (tested with MyRun Firmware BA30.30-CA30.12)
 1. Android/iOS Device with QZ
