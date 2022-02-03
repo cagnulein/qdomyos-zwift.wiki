@@ -24,14 +24,12 @@ Needed:
 Do next steps some minutes (min. 3 minutes) before Run Meetup starts.
 
 Starting MyRun with QZ:
-1. MyRun is powered on.
-1. Place Phone/Tablet with QZ (not running) in lower stand of MyRun
+1. MyRun is powered on
+1. Place Phone/Tablet with QZ (not running) on MyRun in either location.
 1. MyRun wakes up (MyRun start button: green)
-1. ATTENTION: Executing the next steps triggers MyRun into Run mode (Belt starts moving)
 1. Start QZ
-1. QZ should automatically connect to your MyRun
-1. Wait
-1. After about 10 sec MyRun changes automatically into Run mode (MyRun start button: red) - you do not have to press the MyRun start button
+1. QZ automatically connect to MyRun with QZ Paused - Start/Pause button on QZ blinking red, Myrun belt not moving.
+1. Press the MyRun start button to begin run.
 
 Starting Zwift Run on Zwift device:
 1. Start Zwift
