@@ -59,6 +59,7 @@
 |Fitshow|?|Yes|Yes|Yes|Yes|Yes||
 |Healthrider|H70t|Yes|Yes|Yes|Yes|Yes||
 |Horizon|7.0AT|Yes|Yes|Yes|Yes|Yes||
+|Horizon|Paragon X|Yes|Yes|Yes|Yes|Yes||
 |JTX|Sprint 7|Yes|Yes|?|Yes|Yes||
 |NordicTrack|S30|Yes|Yes|Yes|Yes|Yes||
 |NordicTrack|T6.5S|Yes|Yes|Yes|Yes|Yes||
