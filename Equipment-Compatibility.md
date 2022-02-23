@@ -80,7 +80,7 @@
 |Make|Model|Supported|Speed|HRM|Incline Control|Resistance Control|Notes|
 |---|---|---|---|---|---|---|---|
 |Domyos|E-Energy|Yes|Yes|Yes|Yes|Yes||
-|Sole|?|Yes|Yes|Yes|Yes|Yes||
+|Sole|E25|Yes|Yes|Yes|Yes|Yes||
 
 # Rower Compatibility Table (DRAFT)
 
