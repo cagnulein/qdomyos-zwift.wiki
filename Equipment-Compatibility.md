@@ -33,6 +33,7 @@
 |Schwinn|All|Yes|Yes|Yes|Yes|?|No/See Notes|Auto Resistance can be added with 3rd party hardware.|
 |Skandika|?|Yes|Yes|Yes|Yes|No|No||
 |Snode|?|Yes|Yes|Yes|Yes|?|No||
+|Sole|R92 Recumbent Bike|Yes|Yes|Yes|Yes|?|No||
 |Sportplus|?|Yes|Yes|Yes|Yes|?|No||
 |Sporttech|?|Yes|Yes|Yes|Yes|Yes|No||
 |Stages|?|Yes|Yes|Yes|Yes|?|No||
