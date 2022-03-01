@@ -52,6 +52,7 @@
 |Activio|?|Yes|Yes|Yes|Yes|Yes||
 |BH|i.Boxster|Yes|Yes|?|Yes|Yes||
 |Bodytone|DT21|Yes|Yes|Yes|Yes|Yes||
+|Bowflex|BXT216|Yes|Yes|No|No|No||
 |Cadenza|?|Not yet|?|?|?|?||
 |Domyos|Intense Run|Yes|Yes|Yes|Yes|Yes||
 |Domyos|T900c|Yes|Yes|Yes|Yes|Yes||
