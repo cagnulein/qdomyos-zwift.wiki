@@ -60,6 +60,7 @@
 |ESLinker|?|Not yet|?|?|?|?||
 |Echelon|Stride|Yes|Yes|Yes|No|No|Probably we can controll the speed and the incline|
 |Fassi|F 9.4 HRC|Yes|Yes|Yes|Yes|Yes||
+|Fitfiu|MC460|Yes|Yes|?|?|?||
 |Fitshow|?|Yes|Yes|Yes|Yes|Yes||
 |Healthrider|H70t|Yes|Yes|Yes|Yes|Yes||
 |Horizon|7.0AT|Yes|Yes|Yes|Yes|Yes||
