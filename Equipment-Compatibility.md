@@ -70,8 +70,9 @@
 |JTX|Sprint 7|Yes|Yes|?|Yes|Yes||
 |NordicTrack|S30|Yes|Yes|Yes|Yes|Yes||
 |NordicTrack|T6.5S|Yes|Yes|Yes|Yes|Yes||
+|Proform|9.0|Yes|Yes|Yes|?|?||
 |Proform|Sport 7.0C|Yes|Yes|Yes|No|No||
-|Proform|Performance 375i|Yes|Yes|Yes|No|No||
+|Proform|Performance 375i|Yes|Yes|Yes|?|?||
 |Toorx|TRX Route Key|Yes|Yes|Yes|Yes|Yes||
 |Kingsmith|K12|Yes|Yes|n/a|n/a|Yes||
 |Kingsmith|R1 Pro|Yes|Yes|Yes|Yes|Yes||
