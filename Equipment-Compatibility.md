@@ -37,6 +37,7 @@
 |Snode|?|Yes|Yes|Yes|Yes|?|No||
 |Sole|R92 Recumbent Bike|Yes|Yes|Yes|Yes|?|No||
 |Sportplus|?|Yes|Yes|Yes|Yes|?|No||
+|Sportplus|SP-HT-9600-iE|Yes|Yes|Yes|Yes|?|No||
 |Sporttech|?|Yes|Yes|Yes|Yes|Yes|No||
 |Stages|?|Yes|Yes|Yes|Yes|?|No||
 |Tacx|NEO2|Yes|Yes|Yes|Yes|No|Yes||
