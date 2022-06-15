@@ -92,6 +92,7 @@
 |Domyos|E-Energy|Yes|Yes|Yes|Yes|Yes||
 |Nordictrack|FS5i|Yes|Yes|Yes|No|No||
 |Sole|E25|Yes|Yes|Yes|Yes|Yes||
+|Spirit|XG400|Yes|Yes|Yes|Yes|Yes||
 
 # Rower Compatibility Table (DRAFT)
 
