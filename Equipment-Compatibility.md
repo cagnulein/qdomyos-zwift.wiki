@@ -69,6 +69,7 @@
 |Horizon|7.0AT|Yes|Yes|Yes|Yes|Yes||
 |Horizon|Paragon X|Yes|Yes|Yes|Yes|Yes||
 |JTX|Sprint 7|Yes|Yes|?|Yes|Yes||
+|Life Fitness|T5|Yes|Yes|No|No|No||
 |NordicTrack|S30|Yes|Yes|Yes|Yes|Yes||
 |NordicTrack|T6.5S|Yes|Yes|Yes|Yes|Yes||
 |Proform|9.0|Yes|Yes|Yes|?|?||
