@@ -57,6 +57,7 @@
 |Bodytone|DT21|Yes|Yes|Yes|Yes|Yes||
 |Bowflex|BXT216|Yes|Yes|No|No|No||
 |Cadenza|?|Not yet|?|?|?|?||
+|Domyos|Incline Run|Yes|Yes|Yes|Yes|Yes||
 |Domyos|Intense Run|Yes|Yes|Yes|Yes|Yes||
 |Domyos|T900c|Yes|Yes|Yes|Yes|Yes||
 |Domyos|T540c|Yes|Yes|Yes|Yes|Yes||
