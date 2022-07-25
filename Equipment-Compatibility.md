@@ -86,6 +86,7 @@
 |Sole|F80|Yes|Yes|Yes|Yes|Yes|With the Inclination (Experimental) setting ON|
 |Sole|F85|Yes|Yes|Yes|?|?|With the Inclination (Experimental) setting OFF|
 |Spirit|?|Yes|Yes|Yes|Yes|Yes||
+|Spirit|XT385|Yes|Yes|Yes|Yes|Yes||
 |Technogym|Myrun|Yes|Yes|Yes|Yes|Yes|https://github.com/cagnulein/qdomyos-zwift/wiki/Technogym-Myrun-Howto-Auto-Inclination|
 |Toorx|TRX Route Key|Yes|Yes|Yes|Yes|Yes||
 
