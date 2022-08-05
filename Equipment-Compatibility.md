@@ -80,6 +80,7 @@
 |Proform|SE|Yes|Yes|Yes|Yes|Yes||
 |Proform|Sport 7.0C|Yes|Yes|Yes|No|No||
 |Proform|Performance 375i|Yes|Yes|Yes|?|?||
+|Proform|Premiere 900|Yes|Yes|Yes|Yes|In progress||
 |Kingsmith|K12|Yes|Yes|n/a|n/a|Yes||
 |Kingsmith|R1 Pro|Yes|Yes|Yes|Yes|Yes||
 |Kingsmith|R2|Yes|Yes|Yes|Yes|Yes||
