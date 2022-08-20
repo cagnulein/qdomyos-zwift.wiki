@@ -75,6 +75,7 @@
 |Life Fitness|T5|Yes|Yes|No|No|No||
 |NordicTrack|S30|Yes|Yes|Yes|Yes|Yes||
 |NordicTrack|T6.5S|Yes|Yes|Yes|Yes|Yes||
+|NordicTrack|2022 model 1750|Yes|Yes|Yes|In progress|In progress||
 |Octane Fitness|ZR7|Yes|Yes|No|No|No||
 |Proform|9.0|Yes|Yes|Yes|?|?||
 |Proform|SE|Yes|Yes|Yes|Yes|Yes||
