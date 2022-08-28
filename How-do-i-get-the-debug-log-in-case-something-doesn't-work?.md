@@ -9,6 +9,6 @@
 1. Enable the debug log in QZ/Settings/Experimental settings
 2. Quit and Restart QZ
 3. Recreate the issue
-4. Download the free app called "CX File Explorer" https://play.google.com/store/apps/details?id=com.cxinventor.file.explorer&hl=it&gl=US
+4. Download the free app called "CX File Explorer" https://play.google.com/store/apps/details?id=com.cxinventor.file.explorer&hl=it&gl=US or https://play.google.com/store/apps/details?id=com.folderv.file this one for Android 13
 5. Using the CX File Explorer app, go into the folder /android/data/org.cagnulein.qdomyoszwift/. Find the debug log for your session (you can see the date and time in the filename).
 6. Fill out a support request here (https://github.com/cagnulein/qdomyos-zwift/issues) attaching the debug log and any other useful information.
