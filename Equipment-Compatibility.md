@@ -65,6 +65,7 @@
 |Domyos|T540c|Yes|Yes|Yes|Yes|Yes||
 |ESLinker|?|Not yet|?|?|?|?||
 |Echelon|Stride|Yes|Yes|Yes|No|No|Probably we can controll the speed and the incline|
+|Enerfit|X3 Plus Ovicx|Yes|Yes|Yes|Yes|Yes||
 |Fassi|F 9.4 HRC|Yes|Yes|Yes|Yes|Yes||
 |Fitfiu|MC460|Yes|Yes|?|?|?||
 |Fitshow|?|Yes|Yes|Yes|Yes|Yes||
