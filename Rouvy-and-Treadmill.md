@@ -1,0 +1,1 @@
+For the treadmill on Rouvy you need to enable the "Run Cadence Sensor" setting in the experimental settings and restart QZ
