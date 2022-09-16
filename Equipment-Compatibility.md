@@ -44,6 +44,7 @@
 |Stages|?|Yes|Yes|Yes|Yes|?|No||
 |Tacx|NEO2|Yes|Yes|Yes|Yes|No|Yes||
 |Toorx|SRX 500|Yes|Yes|Yes|Yes|Yes|Yes|HRM is not well handled from the bike to QZ. Best is to connect directly an HRM device to QZ. Also, since the bike does not have a real power meter, the watts are overestimated||
+|Tunturi|?|Yes|Yes|Yes|Yes|Yes|Yes||
 |Ultrasport|F-Bike 400B|No|No|Yes|No|No|No||
 |Virtufit|etappe 2.0i|Yes|Yes|Yes|Yes|No|Yes||
 |Virtufit|iconsole HRT 2.1|Yes|Yes|Yes|Yes|Yes|Yes|every thing is supported but you need to connect additional hart rate monitor to make it work with IOS|
