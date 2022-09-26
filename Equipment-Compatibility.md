@@ -4,6 +4,7 @@
 |---|---|---|---|---|---|---|---|---|
 |Abilica|Stream UB VIII|Yes|Yes|Yes|Yes|?|?|from version 2.10, also remeber to enable iConsole bike setting and restart your bike too|
 |Abilica|Voyage BT|Yes|Yes|Yes|?|?|?||
+|AsVIVA|H22|Yes|Yes|Yes|?|?|?||
 |Bowflex|All|Yes|Yes|Yes|Yes|Yes|No/See Notes|Auto Resistance can be added with 3rd party hardware.|
 |BH|I-Airmag|Yes|Yes|Yes|No|Yes|No||
 |Casall|EB600|Yes|Yes|Yes|Yes|Yes|Yes|every thing is supported but you need to connect additional hart rate monitor to make it work with IOS|
