@@ -99,6 +99,7 @@
 |Spirit|XT385|Yes|Yes|Yes|Yes|Yes||
 |Technogym|Myrun|Yes|Yes|Yes|Yes|Yes|https://github.com/cagnulein/qdomyos-zwift/wiki/Technogym-Myrun-Howto-Auto-Inclination|
 |Toorx|TRX Route Key|Yes|Yes|Yes|Yes|Yes||
+|Zipro|Peacemaker|Yes|Yes|?|?|?||
 
 # Elliptical Compatibility Table (DRAFT)
 
