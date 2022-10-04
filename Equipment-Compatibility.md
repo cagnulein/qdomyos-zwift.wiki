@@ -25,6 +25,7 @@
 |Kickr|Snap|Yes|Yes|Yes|Yes|?|Yes||
 |Horizon|GR7|Yes|Yes|Yes|Yes|?|Not yet||
 |MCF|?|Yes|Yes|Yes|Yes|No|No||
+|Nordictrack|GX 2.7|Yes|Yes|Yes|Yes|?|Yes||
 |Nordictrack|S22i|Yes|Yes|Yes|Yes|No|Not yet|You need to use the QZ Companion app on the tablet of the bike|
 |NPE|?|Yes|Yes|Yes|Yes|No|No||
 |Pafers|?|Yes|Yes|Yes|Yes|No|Yes||
@@ -64,6 +65,7 @@
 |Bodytone|DT21|Yes|Yes|Yes|Yes|Yes||
 |Bowflex|BXT216|Yes|Yes|No|No|No||
 |Cadenza|?|Not yet|?|?|?|?||
+|Capital Sports|Infinity Pro 4.0|Yes|Yes|?|?|?||
 |Domyos|Incline Run|Yes|Yes|Yes|Yes|Yes||
 |Domyos|Intense Run|Yes|Yes|Yes|Yes|Yes||
 |Domyos|T900c|Yes|Yes|Yes|Yes|Yes||
@@ -81,7 +83,7 @@
 |Life Fitness|T5|Yes|Yes|No|No|No||
 |NordicTrack|S30|Yes|Yes|Yes|Yes|Yes||
 |NordicTrack|T6.5S|Yes|Yes|Yes|Yes|Yes||
-|NordicTrack|X11i|Yes|Yes|Yes|In progress|In progress||
+|NordicTrack|X11i|Yes|Yes|Yes|In progress|In progress|with the QZ companion app|
 |NordicTrack|2022 model 1750|Yes|Yes|Yes|In progress|In progress||
 |Octane Fitness|ZR7|Yes|Yes|No|No|No||
 |Proform|9.0|Yes|Yes|Yes|?|?||
