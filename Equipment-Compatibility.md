@@ -25,6 +25,7 @@
 |Kickr|Snap|Yes|Yes|Yes|Yes|?|Yes||
 |Horizon|GR7|Yes|Yes|Yes|Yes|?|Not yet||
 |MCF|?|Yes|Yes|Yes|Yes|No|No||
+|Merach|MRK|Yes|Yes|Yes|Yes|No|?||
 |Nordictrack|GX 2.7|Yes|Yes|Yes|Yes|?|Yes||
 |Nordictrack|S22i|Yes|Yes|Yes|Yes|No|Not yet|You need to use the QZ Companion app on the tablet of the bike|
 |NPE|?|Yes|Yes|Yes|Yes|No|No||
