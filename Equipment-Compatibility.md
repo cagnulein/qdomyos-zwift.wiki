@@ -17,6 +17,7 @@
 |Echelon|EX-7s|Yes|Yes|Yes|Yes|Yes|Yes||
 |Favero|Assioma Uno and Duo Power Meter Pedals|Yes|Yes|Yes|Yes|No|No||
 |Fitplus|?|Yes|Yes|Yes|No|No|No||
+|Flow fitness|Stelvio racer pro|Yes|Yes|Yes|Yes|?|Yes||
 |Flywheel|?|Yes|Yes|Yes|Yes|No|No||
 |Iconcept|?|Yes|Yes|Yes|No|No|Yes||
 |Inspire|IC1.5|Yes|Yes|Yes|Yes|?|No||
