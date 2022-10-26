@@ -33,7 +33,6 @@
 |Pafers|?|Yes|Yes|Yes|Yes|No|Yes||
 |Proform|Carbon CX|Yes|Yes|Yes|Yes|?|?||
 |Proform|CSX325 exercise recumbent|Yes|Yes|Yes|Yes|?|?||
-|Proform|PRO 2000|Yes|Yes|Yes|Yes|?|Not yet|You need to use the QZ Companion app on the tablet of the bike|
 |Proform|TDF Studio / TDF 1.0|Yes|Yes|Yes|Yes|Yes|Yes*|* bike resistance adjusts based on incline, bike incline auto-adjusts based on Zwift incline data|
 |Proform|TDF 4.0|Yes|Yes|Yes|Yes|Yes|Yes||
 |Proform|TDF 5.0|Yes|Yes|Yes|Yes|Yes|Yes||
@@ -90,6 +89,7 @@
 |NordicTrack|2022 model 1750|Yes|Yes|Yes|In progress|In progress||
 |Octane Fitness|ZR7|Yes|Yes|No|No|No||
 |Proform|9.0|Yes|Yes|Yes|?|?||
+|Proform|PRO 2000|Yes|Yes|Yes|In progress|In progress|with the QZ companion app|
 |Proform|SE|Yes|Yes|Yes|Yes|Yes||
 |Proform|Sport 7.0C|Yes|Yes|Yes|No|No||
 |Proform|Performance 375i|Yes|Yes|Yes|?|?||
