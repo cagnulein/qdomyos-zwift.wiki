@@ -11,6 +11,7 @@
 |Feature|Bike|Treadmill|Elliptical|Rower|Notes|
 |:---|:---:|:---:|:---:|:---:|---:|
 |Bike metrics on the peloton app|X||X|||
+|Power zone with auto resistance|X|||||
 |Peloton real-time resistance conversion|X||X||with the possibility to customize it|
 |Peloton real-time auto-resistance|X||X||with the possibility to customize it|
 |Peloton auto speed and auto inclination||X|X||with the possibility to customize it|
