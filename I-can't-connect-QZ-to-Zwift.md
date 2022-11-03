@@ -35,4 +35,4 @@ To reset your PRAM, try these quick steps:
 7. Re-pair all of your Bluetooth accessories and everything should work as expected.
 
 # For Zwift PC Users:
-- not all the bluetooth dongles are ok, one that will work for sure is https://www.amazon.com/dp/B07V1SZCY6?psc=1&ref=ppx_yo2_dt_b_product_details&fbclid=IwAR1FvtVf-9PJzFw1qcjE1xJ-uQ-z-oe-VQAJYFm1Y-qq8v_P_LijkYFAGOY
+- not all the bluetooth dongles are ok, one that will work for sure is https://amzn.to/3NyvQRG
