@@ -86,7 +86,8 @@
 |NordicTrack|S30|Yes|Yes|Yes|Yes|Yes||
 |NordicTrack|T6.5S|Yes|Yes|Yes|Yes|Yes||
 |NordicTrack|X11i|Yes|Yes|Yes|In progress|In progress|with the QZ companion app|
-|NordicTrack|2022 model 1750|Yes|Yes|Yes|In progress|In progress||
+|NordicTrack|2022 model 1750|Yes|Yes|Yes|In progress|In progress|with the QZ companion app|
+|NordicTrack|EXP 10i|Yes|Yes|Yes|In progress|In progress|with the QZ companion app|
 |Octane Fitness|ZR7|Yes|Yes|No|No|No||
 |Proform|9.0|Yes|Yes|Yes|?|?||
 |Proform|PRO 2000|Yes|Yes|Yes|In progress|In progress|with the QZ companion app|
