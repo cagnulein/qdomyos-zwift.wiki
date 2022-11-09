@@ -21,6 +21,7 @@
 |Flywheel|?|Yes|Yes|Yes|Yes|No|No||
 |Iconcept|?|Yes|Yes|Yes|No|No|Yes||
 |Inspire|IC1.5|Yes|Yes|Yes|Yes|?|No||
+|JK Fitness|577|Yes|Yes|Yes|Yes|?|No||
 |Keep|C1|Yes|Yes|Yes|Yes|No|No||
 |Keiser|m3i|Yes|Yes|Yes|Yes|Yes|No|Also without the converter!|
 |Kickr|Snap|Yes|Yes|Yes|Yes|?|Yes||
