@@ -64,6 +64,7 @@
 |Make|Model|Supported|Speed|HRM|Incline Control|Speed Control|Notes|
 |---|---|---|---|---|---|---|---|
 |Activio|?|Yes|Yes|Yes|Yes|Yes||
+|ArtGo|LEONARDO|Yes|Yes|?|Yes|Yes||
 |BH|i.Boxster|Yes|Yes|?|Yes|Yes||
 |Bodytone|DT21|Yes|Yes|Yes|Yes|Yes||
 |Bowflex|BXT216|Yes|Yes|No|No|No||
