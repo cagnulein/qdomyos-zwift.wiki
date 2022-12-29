@@ -92,6 +92,7 @@
 |NordicTrack|2022 model 1750|Yes|Yes|Yes|In progress|In progress|with the QZ companion app|
 |NordicTrack|EXP 10i|Yes|Yes|Yes|In progress|In progress|with the QZ companion app|
 |Octane Fitness|ZR7|Yes|Yes|No|No|No||
+|Proform|595i|Yes|Yes|Yes|?|?||
 |Proform|9.0|Yes|Yes|Yes|?|?||
 |Proform|PRO 2000|Yes|Yes|Yes|In progress|In progress|with the QZ companion app|
 |Proform|SE|Yes|Yes|Yes|Yes|Yes||
