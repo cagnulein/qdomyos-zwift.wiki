@@ -89,17 +89,17 @@
 |NordicTrack|Elite 900|Yes|Yes|Yes|Yes|Yes||
 |NordicTrack|S30|Yes|Yes|Yes|Yes|Yes||
 |NordicTrack|T6.5S|Yes|Yes|Yes|Yes|Yes||
-|NordicTrack|X11i|Yes|Yes|Yes|In progress|In progress|with the QZ companion app|
-|NordicTrack|2022 model 1750|Yes|Yes|Yes|In progress|In progress|with the QZ companion app|
-|NordicTrack|EXP 10i|Yes|Yes|Yes|In progress|In progress|with the QZ companion app|
+|NordicTrack|X11i|Yes|Yes|Yes|Yes|Yes|with the QZ companion app|
+|NordicTrack|2022 model 1750|Yes|Yes|Yes|Yes|Yes|with the QZ companion app|
+|NordicTrack|EXP 10i|Yes|Yes|Yes|Yes|Yes|with the QZ companion app|
 |Octane Fitness|ZR7|Yes|Yes|No|No|No||
 |Proform|595i|Yes|Yes|Yes|?|?||
 |Proform|9.0|Yes|Yes|Yes|?|?||
-|Proform|PRO 2000|Yes|Yes|Yes|In progress|In progress|with the QZ companion app|
+|Proform|PRO 2000|Yes|Yes|Yes|Yes|Yes|with the QZ companion app|
 |Proform|SE|Yes|Yes|Yes|Yes|Yes||
 |Proform|Sport 7.0C|Yes|Yes|Yes|No|No||
 |Proform|Performance 375i|Yes|Yes|Yes|?|?||
-|Proform|Premiere 900|Yes|Yes|Yes|Yes|In progress||
+|Proform|Premiere 900|Yes|Yes|Yes|Yes|Yes||
 |Kingsmith|K12|Yes|Yes|n/a|n/a|Yes||
 |Kingsmith|R1 Pro|Yes|Yes|Yes|Yes|Yes||
 |Kingsmith|R2|Yes|Yes|Yes|Yes|Yes||
