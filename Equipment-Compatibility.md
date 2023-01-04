@@ -87,6 +87,7 @@
 |JTX|Sprint 7|Yes|Yes|?|Yes|Yes||
 |Life Fitness|T5|Yes|Yes|No|No|No||
 |NordicTrack|Elite 900|Yes|Yes|Yes|Yes|Yes||
+|NordicTrack|S25i|Yes|Yes|Yes|Yes|Yes||
 |NordicTrack|S30|Yes|Yes|Yes|Yes|Yes||
 |NordicTrack|T6.5S|Yes|Yes|Yes|Yes|Yes||
 |NordicTrack|X11i|Yes|Yes|Yes|Yes|Yes|with the QZ companion app|
