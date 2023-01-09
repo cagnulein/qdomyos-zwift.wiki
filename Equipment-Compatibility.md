@@ -7,6 +7,7 @@
 |AsVIVA|H22|Yes|Yes|Yes|?|?|?||
 |Bowflex|All|Yes|Yes|Yes|Yes|Yes|No/See Notes|Auto Resistance can be added with 3rd party hardware.|
 |BH|I-Airmag|Yes|Yes|Yes|No|Yes|No||
+|Care Fitness|CV-351|Yes|Yes|Yes|Yes|Yes|Yes|
 |Casall|EB600|Yes|Yes|Yes|Yes|Yes|Yes|every thing is supported but you need to connect additional hart rate monitor to make it work with IOS|
 |Chrono|?|Yes|Yes|Yes|Yes|No|No||
 |DKN|am3i|Yes|Yes|Yes|Yes|?|Yes||
