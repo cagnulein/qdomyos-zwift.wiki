@@ -89,6 +89,7 @@
 |Life Fitness|T5|Yes|Yes|No|No|No||
 |Nautilus|T618|Yes|Yes|Yes|Yes|Yes|https://github.com/cagnulein/qdomyos-zwift/issues/1074|
 |NordicTrack|Elite 900|Yes|Yes|Yes|Yes|Yes||
+|NordicTrack|i10|Yes|Yes|Yes|Yes|Yes|with the QZ companion app|
 |NordicTrack|S25i|Yes|Yes|Yes|Yes|Yes||
 |NordicTrack|S30|Yes|Yes|Yes|Yes|Yes||
 |NordicTrack|T6.5S|Yes|Yes|Yes|Yes|Yes||
