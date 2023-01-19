@@ -49,6 +49,7 @@
 |Sportplus|SP-HT-9600-iE|Yes|Yes|Yes|Yes|?|No||
 |Sporttech|?|Yes|Yes|Yes|Yes|Yes|No||
 |Sporttech|F37|Yes|Yes|Yes|Yes|Yes|?||
+|Sportstech|SX600|Yes|Yes|Yes|Yes|Yes|?|With the settings fitplus bike and sx600 enabled|
 |Stages|?|Yes|Yes|Yes|Yes|?|No||
 |Tacx|NEO2|Yes|Yes|Yes|Yes|No|Yes||
 |Toorx|SRX 500|Yes|Yes|Yes|Yes|Yes|Yes|HRM is not well handled from the bike to QZ. Best is to connect directly an HRM device to QZ. Also, since the bike does not have a real power meter, the watts are overestimated||
