@@ -69,6 +69,7 @@
 |Activio|?|Yes|Yes|Yes|Yes|Yes||
 |ArtGo|LEONARDO|Yes|Yes|?|Yes|Yes||
 |BH|i.Boxster|Yes|Yes|?|Yes|Yes||
+|BH|i.Boxster Plus|Yes|Yes|?|Yes|Yes|needs to select the right setting in the pafers treadmill section|
 |Bodytone|DT21|Yes|Yes|Yes|Yes|Yes||
 |Bowflex|BXT216|Yes|Yes|No|No|No||
 |Bowflex|T6|Yes|Yes|No|No|No||
