@@ -36,6 +36,7 @@
 |Pafers|?|Yes|Yes|Yes|Yes|No|Yes||
 |Proform|Carbon CX|Yes|Yes|Yes|Yes|?|?||
 |Proform|CSX325 exercise recumbent|Yes|Yes|Yes|Yes|?|?||
+|Proform|Cycle Trainer 400 Ri|Yes|Yes|Yes|Yes|Yes|?|need to enable the Cycle Trainer 400 setting in the proform bike settings|
 |Proform|TDF Studio / TDF 1.0|Yes|Yes|Yes|Yes|Yes|Yes*|* bike resistance adjusts based on incline, bike incline auto-adjusts based on Zwift incline data|
 |Proform|TDF 4.0|Yes|Yes|Yes|Yes|Yes|Yes||
 |Proform|TDF 5.0|Yes|Yes|Yes|Yes|Yes|Yes||
