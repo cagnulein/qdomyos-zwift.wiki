@@ -133,7 +133,7 @@
 |Nordictrack|FS5i|Yes|Yes|Yes|No|No||
 |Sole|E25|Yes|Yes|Yes|Yes|Yes||
 |Spirit|XG400|Yes|Yes|Yes|Yes|Yes||
-
+|Proform|Hybrid Trainer XT|Yes|Yes|No|Yes|Yes||
 # Rower Compatibility Table (DRAFT)
 
 |Make|Model|Supported|Pace|Stroke Rate|Power|HRM|Notes|
