@@ -16,6 +16,7 @@
 |Echelon|EX-4s|Yes|Yes|Yes|Yes|Yes|Yes||
 |Echelon|EX-5 / EX-5s|Yes|Yes|Yes|Yes|Yes|Yes||
 |Echelon|EX-7s|Yes|Yes|Yes|Yes|Yes|Yes||
+|Echelon|EX-8s|No|No|No|No|No|No|https://github.com/cagnulein/qdomyos-zwift/issues/1213|
 |Favero|Assioma Uno and Duo Power Meter Pedals|Yes|Yes|Yes|Yes|No|No||
 |Fitplus|?|Yes|Yes|Yes|No|No|No||
 |Flow fitness|Stelvio racer pro|Yes|Yes|Yes|Yes|?|Yes||
