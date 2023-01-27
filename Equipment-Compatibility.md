@@ -94,6 +94,7 @@
 |Life Fitness|T5|Yes|Yes|No|No|No||
 |Muscle Squad|P300|Yes|Yes|Yes|Yes|Yes|Fitshow treadmill|
 |Nautilus|T618|Yes|Yes|Yes|Yes|Yes|https://github.com/cagnulein/qdomyos-zwift/issues/1074|
+|NordicTrack|C1750|Yes|Yes|Yes|Not yet|Not yet|with the QZ companion app https://github.com/cagnulein/qdomyos-zwift/issues/1193|
 |NordicTrack|Elite 900|Yes|Yes|Yes|Yes|Yes||
 |NordicTrack|Exp7i|Yes|Yes|Yes|Yes|Yes|with the QZ companion app https://github.com/cagnulein/QZCompanionNordictrackTreadmill/issues/24|
 |NordicTrack|Exp10i|Yes|Yes|Yes|Yes|Yes|with the QZ companion app https://github.com/cagnulein/qdomyos-zwift/issues/1126|
