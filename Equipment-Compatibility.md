@@ -87,7 +87,7 @@
 |Fassi|F 9.4 HRC|Yes|Yes|Yes|Yes|Yes||
 |Fitfiu|MC460|Yes|Yes|?|?|?||
 |Fitshow|?|Yes|Yes|Yes|Yes|Yes||
-|Healthrider|H70t|Yes|Yes|Yes|Yes|Yes||
+|Healthrider|H70t|Yes|Yes|Yes|Yes|Yes|enabling the Nordictrack T6.5S profile|
 |Horizon|7.0AT|Yes|Yes|Yes|Yes|Yes||
 |Horizon|Paragon X|Yes|Yes|Yes|Yes|Yes||
 |Horizon|T202|Yes|Yes|?|?|?||
