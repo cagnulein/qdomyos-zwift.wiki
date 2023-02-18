@@ -81,6 +81,7 @@
 |Domyos|Intense Run|Yes|Yes|Yes|Yes|Yes||
 |Domyos|T900c|Yes|Yes|Yes|Yes|Yes||
 |Domyos|T540c|Yes|Yes|Yes|Yes|Yes||
+|Dynamax|Runningpad|Yes|Yes|Yes|Yes|Yes||
 |ESLinker|?|Not yet|?|?|?|?||
 |Echelon|Stride|Yes|Yes|Yes|No|No|Probably we can controll the speed and the incline|
 |Enerfit|X3 Plus Ovicx|Yes|Yes|Yes|Yes|Yes||
