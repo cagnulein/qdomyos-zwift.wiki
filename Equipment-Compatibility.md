@@ -60,6 +60,11 @@
 |Ultrasport|F-Bike 400B|No|No|Yes|No|No|No||
 |Virtufit|etappe 2.0i|Yes|Yes|Yes|Yes|No|Yes||
 |Virtufit|iconsole HRT 2.1|Yes|Yes|Yes|Yes|Yes|Yes|every thing is supported but you need to connect additional hart rate monitor to make it work with IOS|
+|Wahoo|Kickr Bike|Yes|Yes|Yes|Yes|No|Yes|with the firmware updated|
+|Wahoo|Kickr Core|Yes|Yes|Yes|Yes|No|Yes|with the firmware updated|
+|Wahoo|Kickr V4|Yes|Yes|Yes|Yes|No|Yes|with the firmware updated|
+|Wahoo|Kickr V5|Yes|Yes|Yes|Yes|No|Yes|with the firmware updated|
+|Wahoo|Kickr V6|Yes|Yes|Yes|Yes|No|Yes|with the firmware updated|
 |Yesoul|M1 Pro|Yes|Yes|Yes|Yes|No|No||
 |Yesoul|?|Yes|Yes|Yes|Yes|No|No||
 |Yesoul|C1H|Yes|Yes|Yes|Yes|No|No||
