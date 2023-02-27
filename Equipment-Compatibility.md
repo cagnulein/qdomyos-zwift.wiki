@@ -110,6 +110,7 @@
 |NordicTrack|S25i|Yes|Yes|Yes|Yes|Yes||
 |NordicTrack|S30|Yes|Yes|Yes|Yes|Yes||
 |NordicTrack|T6.5S|Yes|Yes|Yes|Yes|Yes||
+|NordicTrack|T14|Yes|Yes|Yes|Yes|Yes|with the QZ companion app selecting C1750 https://github.com/cagnulein/qdomyos-zwift/issues/1291|
 |NordicTrack|X11i|Yes|Yes|Yes|Yes|Yes|with the QZ companion app|
 |NordicTrack|2022 model 1750|Yes|Yes|Yes|Yes|Yes|with the QZ companion app|
 |NordicTrack|EXP 10i|Yes|Yes|Yes|Yes|Yes|with the QZ companion app|
