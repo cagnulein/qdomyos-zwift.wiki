@@ -116,6 +116,7 @@
 |NordicTrack|2022 model 1750|Yes|Yes|Yes|Yes|Yes|with the QZ companion app|
 |NordicTrack|EXP 10i|Yes|Yes|Yes|Yes|Yes|with the QZ companion app|
 |Octane Fitness|ZR7|Yes|Yes|No|No|No||
+|Octane Fitness|ZR8|Yes|Yes|No|No|No|Cadence also getting through, https://github.com/cagnulein/qdomyos-zwift/issues/1338|
 |Proform|595i|Yes|Yes|Yes|?|?||
 |Proform|9.0|Yes|Yes|Yes|?|?||
 |Proform|PRO 2000|Yes|Yes|Yes|Yes|Yes|with the QZ companion app|
