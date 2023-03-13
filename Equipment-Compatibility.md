@@ -137,6 +137,7 @@
 |Technogym|Myrun|Yes|Yes|Yes|Yes|Yes|https://github.com/cagnulein/qdomyos-zwift/wiki/Technogym-Myrun-Howto-Auto-Inclination|
 |Toorx|TRX Route Key|Yes|Yes|Yes|Yes|Yes||
 |Umay|Walking Pad White|Yes|Yes|?|?|?|[#1073](https://github.com/cagnulein/qdomyos-zwift/issues/1073#issuecomment-1349530027)|
+|Zipro|Notus|Yes|Yes|Yes|Yes|Yes||
 |Zipro|Peacemaker|Yes|Yes|?|?|?||
 
 # Elliptical Compatibility Table (DRAFT)
