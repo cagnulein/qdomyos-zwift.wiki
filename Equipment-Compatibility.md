@@ -100,7 +100,7 @@
 |JTX|Sprint 7|Yes|Yes|?|Yes|Yes||
 |Life Fitness|T5|Yes|Yes|No|No|No||
 |Muscle Squad|P300|Yes|Yes|Yes|Yes|Yes|Fitshow treadmill|
-|Nautilus|T618|Yes|Yes|Yes|Yes|Yes|https://github.com/cagnulein/qdomyos-zwift/issues/1074|
+|Nautilus|T618|Yes|Yes|No|No|No|https://github.com/cagnulein/qdomyos-zwift/issues/1074|
 |NoblePRO|Connect|Yes|Yes|Yes|Yes|Yes||
 |NordicTrack|2450|Yes|Yes|Yes|Not yet|Not yet|with the QZ companion app https://github.com/cagnulein/qdomyos-zwift/issues/1332|
 |NordicTrack|C1750|Yes|Yes|Yes|Not yet|Not yet|with the QZ companion app https://github.com/cagnulein/qdomyos-zwift/issues/1193|
