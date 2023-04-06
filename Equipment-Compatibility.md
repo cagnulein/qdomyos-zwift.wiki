@@ -30,6 +30,7 @@
 |Horizon|GR7|Yes|Yes|Yes|Yes|?|Not yet||
 |MCF|?|Yes|Yes|Yes|Yes|No|No||
 |Merach|MRK|Yes|Yes|Yes|Yes|No|?||
+|Nautilus|B616|Yes|Yes|Yes|Yes|No|No||
 |Nordictrack|GX 2.7|Yes|Yes|Yes|Yes|?|Yes||
 |Nordictrack|S15i|Yes|Yes|Yes|Yes|No|Not yet|You need to use the QZ Companion app on the tablet of the bike https://github.com/cagnulein/QZCompanionNordictrackTreadmill/issues/31| 
 |Nordictrack|S22i|Yes|Yes|Yes|Yes|No|Not yet|You need to use the QZ Companion app on the tablet of the bike|
