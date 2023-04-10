@@ -1,8 +1,8 @@
 This setup involves 3 app and 2 devices (don't be scary, it's easy :D )
 
 **1. Apps**
-- QZ
-- QZ AI Companion
+- QZ ( https://play.google.com/store/apps/details?id=org.cagnulen.qdomyoszwift&hl=it&gl=US or https://apps.apple.com/us/app/qz-qdomyos-zwift/id1543684531 )
+- QZ AI Companion ( https://www.amazon.com/dp/B0C1RXFTTH/ref=sr_1_2?qid=1681071628&refinements=p_4%3ARoberto+Viola&s=mobile-apps&search-type=ss&sr=1-2 )
 - Peloton 
 
 **2. Devices**
