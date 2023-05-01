@@ -31,6 +31,7 @@
 |MCF|?|Yes|Yes|Yes|Yes|No|No||
 |Merach|MRK|Yes|Yes|Yes|Yes|No|?||
 |Nautilus|B616|Yes|Yes|Yes|Yes|No|No||
+|Nexgim|QB-C01 smart bike|Yes|Yes|Yes|Yes|Yes|No|enable the hammer race s setting (https://github.com/cagnulein/qdomyos-zwift/issues/1433#top)|
 |Nordictrack|GX 2.7|Yes|Yes|Yes|Yes|?|Yes||
 |Nordictrack|S15i|Yes|Yes|Yes|Yes|No|Not yet|You need to use the QZ Companion app on the tablet of the bike https://github.com/cagnulein/QZCompanionNordictrackTreadmill/issues/31| 
 |Nordictrack|S22i|Yes|Yes|Yes|Yes|No|Not yet|You need to use the QZ Companion app on the tablet of the bike|
