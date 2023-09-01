@@ -36,3 +36,9 @@ To reset your PRAM, try these quick steps:
 
 # For Zwift PC Users:
 - not all the bluetooth dongles are ok, one that will work for sure is https://amzn.to/3NyvQRG
+
+# Can I use Zwift and QZ on the same device?
+- if zwift runs on the ipad, you can run qz on the same device keeping qz on slide view
+- if zwift runs on the iphone, you have to use qz on another device
+- if zwift runs on android, you can use qz on the same android device, enabling the android notification setting in the qz experimental settings
+- if zwift runs on a pc, you can use qz on the same pc!
