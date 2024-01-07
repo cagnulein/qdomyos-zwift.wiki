@@ -11,7 +11,8 @@ Then you just need to enable the setting in QZ under the Zwift menu, to enable t
 More info about the installation here: https://github.com/cagnulein/qdomyos-zwift/issues/1581#issuecomment-1660774335
 
 **on Android, iOS:**
-you have to use the meetup workaround for auto inclination on free run. Check this for more detail https://www.youtube.com/watch?v=KTQ2n7yeDbo
+you have to add your zwift credentials in the settings (requires QZ version 2.16.30) for auto inclination on free run.
+you have to use the meetup workaround (for QZ version < 2.16.30) for auto inclination on free run. Check this for more detail https://www.youtube.com/watch?v=KTQ2n7yeDbo
 On workout, you need to load the ZWO file of the workout in QZ also, then QZ will set the speed and inclination!
 
 _Requirement:_
