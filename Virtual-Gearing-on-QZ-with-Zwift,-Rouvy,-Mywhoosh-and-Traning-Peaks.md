@@ -66,4 +66,8 @@ For Wahoo and Zwift trainers you have a special page under QZ->Settings->Bike se
 
 <img width="630" alt="Screenshot 2024-11-19 at 11 35 38" src="https://github.com/user-attachments/assets/2d064f8c-746c-43e1-addc-2190dd5a4461">
 
+If you have a compatible Zwift Hub device (so you see gears directly on zwift without using qz) you have also enable this if you want to customize gears
+
+![IMG_6725](https://github.com/user-attachments/assets/dc350281-c46f-4eb4-9f57-8881c97bebe0)
+
 
