@@ -64,6 +64,8 @@ Be sure to have connected everything on QZ first as suggested above. Then pair Q
 
 For Wahoo and Zwift trainers you have a special page under QZ->Settings->Bike settings->Wahoo where you can change the preset for the gears!
 
+This feature is available from the version 2.18.5. On android you can join the beta to obtain it https://play.google.com/apps/testing/org.cagnulen.qdomyoszwift and on iOS you can write me to roberto.viola83@gmail.com
+
 <img width="630" alt="Screenshot 2024-11-19 at 11 35 38" src="https://github.com/user-attachments/assets/2d064f8c-746c-43e1-addc-2190dd5a4461">
 
 If you have a compatible Zwift Hub device (so you see gears directly on zwift without using qz) you have also enable this if you want to customize gears
