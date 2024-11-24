@@ -1,5 +1,6 @@
-_You can ignore this page, it's mostly so I can keep clear what I'm running and share that info with interested parties_
-_I'll try to bury it in the page hierarchy... darn that's not possible per https://github.com/orgs/community/discussions/23914_
+_You can ignore this page, it's mostly so I can keep clear what I'm running and share that info with interested parties._
+
+_I tried to bury the page in the page hierarchy... but there is no hierarchy per https://github.com/orgs/community/discussions/23914_
 
 * Echelon EX5
 * QZ on Huawei Android 7 (on the tablet holder)
@@ -13,4 +14,8 @@ _I'll try to bury it in the page hierarchy... darn that's not possible per https
 
 No uploads yet, though I intend to use:
 * Strava or Map My Ride
+
+- QZ controlled resistance works, but Zwift doesn't control it yet (perhaps because I'm a beginner in .
+- No gear shifting (feature in beta that the resistance knob can be used for gear shifting but I don't yet have access to the beta)
+
 
