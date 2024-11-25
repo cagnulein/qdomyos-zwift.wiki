@@ -1,5 +1,7 @@
 _You can ignore this page, it's mostly so I can keep clear what I'm running and share that info with interested parties._
 
+# please post it here https://github.com/cagnulein/qdomyos-zwift/discussions/2824 and delete this. thanks
+
 _I tried to bury the page in the page hierarchy... but there is no hierarchy per https://github.com/orgs/community/discussions/23914_
 
 * Echelon EX5
