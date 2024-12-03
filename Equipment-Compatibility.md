@@ -149,6 +149,7 @@
 |Make|Model|Supported|Speed|HRM|Incline Control|Resistance Control|Notes|
 |---|---|---|---|---|---|---|---|
 |Domyos|E-Energy|Yes|Yes|Yes|Yes|Yes||
+|Life Fitness|Classic 95Xi|Yes|Yes|Yes|No|No| Connect via serial port. Can also connect via network serial port tby entering ip:port in the comport settings. Note: this is likely work for other CSAFE devices like treadmill|
 |Nordictrack|FS5i|Yes|Yes|Yes|No|No||
 |Sole|E25|Yes|Yes|Yes|Yes|Yes||
 |Spirit|XG400|Yes|Yes|Yes|Yes|Yes||
