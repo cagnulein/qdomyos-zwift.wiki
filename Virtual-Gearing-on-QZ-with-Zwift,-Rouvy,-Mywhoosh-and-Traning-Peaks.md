@@ -10,7 +10,7 @@ Virtual gearing can be obtained in QZ with these devices:
 
 ### Zwift Click
 
-For the zwift click, first be sure that your firmware is updated. This is mandatory: open the Zwift Companion app and update it in case.
+For the zwift click,** first be sure that your firmware is updated**. This is mandatory: open the Zwift Companion app and update it in case.
 Then close the companion and open QZ and enable the Zwift Click setting under accessories in the QZ settings and restart QZ
 
 <img width="631" alt="Screenshot 2024-11-19 at 11 37 22" src="https://github.com/user-attachments/assets/da712b43-7a50-4099-902d-5fb5e59c3159">
