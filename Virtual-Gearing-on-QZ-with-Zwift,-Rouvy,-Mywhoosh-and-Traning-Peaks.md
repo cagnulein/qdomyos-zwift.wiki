@@ -21,6 +21,8 @@ Enable the Zwift Play under the accessories settings->Zwift in QZ and restart QZ
 
 Eanble also the Gear tile in the Tiles settings in QZ to see the gear in realtime
 
+You can validate if your Zwift Play is working correctly with QZ by clicking the Zwift Play gear buttons and watching the gear tile - it should show the gear moving up or down accordingly.
+
 <img width="628" alt="Screenshot 2024-11-19 at 11 37 44" src="https://github.com/user-attachments/assets/a8a57a01-f168-4793-8f31-5469bff48269">
 
 
@@ -56,6 +58,8 @@ For this method you need version 2.18.6. On android you can join the beta to obt
 ### Rouvy, Mywhoosh, Training Peaks Indievelo and other
 
 Be sure to have connected everything on QZ first as suggested above. Then pair QZ on this app for Power, Cadence and Controllable. Now changing the gears will also effect the experience in the game!
+
+For Zwift Ride users that want to use one of the listed apps other than Zwift, it is necessary to connect QZ with your "Smart trainer" (like the kickr core), not the "Zwift Ride". Otherwise, you won't be able to see and steer the tiles. The visibility of the tiles is a good indicator that the connection to the smart trainer is generally correct. Wattage data, speed etc should also change in line with your riding.
 
 ![image](https://github.com/user-attachments/assets/4335612a-9420-422b-a115-17cd69471348)
 
