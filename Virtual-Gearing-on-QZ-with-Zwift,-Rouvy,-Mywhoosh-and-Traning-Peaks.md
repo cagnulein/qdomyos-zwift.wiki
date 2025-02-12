@@ -53,7 +53,15 @@ Enable the gear tile in the tiles settings in qz to see the current gear number 
 On Zwift you have several options to get Virtual Gearing from QZ. The easiest one is to connect the trainer and the Zwift click, play, ride, bluetooth remote or even just qz, directly in QZ and pair Zwift with QZ for Power, Cadence and Resistance and HR (if you would like to)
 
 Also you can use this method to have gears directly on Zwift https://www.youtube.com/watch?v=mJl2zkQ2SuA
-For this method you need version 2.18.6. On android you can join the beta to obtain it https://play.google.com/apps/testing/org.cagnulen.qdomyoszwift and on iOS you can write me to roberto.viola83@gmail.com
+For this method you need version 2.18.6. On iOS you can write me to roberto.viola83@gmail.com to obtain it
+
+**IMPORTANT:**
+
+Don't change the default gear settings in Zwift, they must be set like their default so
+
+![image](https://github.com/user-attachments/assets/1a280983-d027-423e-a422-82ae10788a87)
+![image](https://github.com/user-attachments/assets/3f2eb624-8fc4-48cd-a869-dc7dbf7fde7b)
+
 
 ### Rouvy, Mywhoosh, Training Peaks Indievelo and other
 
