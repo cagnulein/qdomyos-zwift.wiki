@@ -76,6 +76,8 @@ For Zwift Ride users that want to use one of the listed apps other than Zwift, i
 
 For Wahoo and Zwift trainers you have a special page under QZ->Settings->Bike settings->Wahoo where you can change the preset for the gears!
 
+**Be sure to set the real chain ring and cog size here** otherwise you will get too hard or too soft resistance with virtual gearing
+
 This feature is available from the version 2.18.5. On android you can join the beta to obtain it https://play.google.com/apps/testing/org.cagnulen.qdomyoszwift and on iOS you can write me to roberto.viola83@gmail.com
 
 <img width="630" alt="Screenshot 2024-11-19 at 11 35 38" src="https://github.com/user-attachments/assets/2d064f8c-746c-43e1-addc-2190dd5a4461">
@@ -84,4 +86,7 @@ If you have a compatible Zwift Hub device (so you see gears directly on zwift wi
 
 ![IMG_6725](https://github.com/user-attachments/assets/dc350281-c46f-4eb4-9f57-8881c97bebe0)
 
+also be sure that the Wahoo app have these settings enabled
+
+<img src="https://private-user-images.githubusercontent.com/245886950/519798105-e46c8f57-1e4a-41bd-a6e1-3ce1b7ddbf8d.jpg?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NjQyNTg5NDQsIm5iZiI6MTc2NDI1ODY0NCwicGF0aCI6Ii8yNDU4ODY5NTAvNTE5Nzk4MTA1LWU0NmM4ZjU3LTFlNGEtNDFiZC1hNmUxLTNjZTFiN2RkYmY4ZC5qcGc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjUxMTI3JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI1MTEyN1QxNTUwNDRaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT01N2MwY2Q2ZTBlZjBhMGVmMWVmNDFhODFlNzc3Y2Q3N2YyYjg0ODQzN2E0Yjk0MWJmMWIzYWUxMmIxZjVlNjhmJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.FagaNiMOVTpDI-OPE5Ek-q4XJtvCjyo6Xo9lcexC1tk">
 
