@@ -63,14 +63,21 @@ Don't change the default gear settings in Zwift, they must be set like their def
 ![image](https://github.com/user-attachments/assets/3f2eb624-8fc4-48cd-a869-dc7dbf7fde7b)
 
 
-### Rouvy, Mywhoosh, Training Peaks Indievelo and other
+## Rouvy, Mywhoosh, Training Peaks Indievelo and other
 
 Be sure to have connected everything on QZ first as suggested above. Then pair QZ on this app for Power, Cadence and Controllable. Now changing the gears will also effect the experience in the game!
 
 For Zwift Ride users that want to use one of the listed apps other than Zwift, it is necessary to connect QZ with your "Smart trainer" (like the kickr core), not the "Zwift Ride". Otherwise, you won't be able to see and steer the tiles. The visibility of the tiles is a good indicator that the connection to the smart trainer is generally correct. Wattage data, speed etc should also change in line with your riding.
 
+### Rouvy
+
+In order to be able to pair QZ as wifi instead of bluetooth to Rouvy, remember to enable the Rouvy Compatibility flag in the Rouvy Options in QZ settings
+
 ![image](https://github.com/user-attachments/assets/4335612a-9420-422b-a115-17cd69471348)
 
+### Mywhoosh
+
+In order to be able to pair QZ as wifi instead of bluetooth to Mywhoosh, remember to disable the "Get Gears from Zwift" flag in the Zwift Options in QZ settings
 
 ## Wahoo and Zwift trainers
 
