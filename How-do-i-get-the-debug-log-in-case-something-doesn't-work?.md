@@ -17,6 +17,11 @@ https://github.com/user-attachments/assets/1038077f-7cef-437c-89c4-927ea2f534b3
 4. Open the Files app, go into the folder /Documents/QZ/. Find the debug log for your session (you can see the date and time in the filename).
 5. Fill out a support request here (https://github.com/cagnulein/qdomyos-zwift/issues) attaching the debug log and any other useful information.
 
+
+https://github.com/user-attachments/assets/e6978f6c-a636-4c91-b98f-7580bcadc32c
+
+
+
 ### Android 13 or less
 1. Enable the debug log in QZ/Settings/Experimental settings
 2. Quit and Restart QZ
