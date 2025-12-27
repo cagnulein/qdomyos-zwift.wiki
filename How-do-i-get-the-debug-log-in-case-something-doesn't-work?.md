@@ -6,6 +6,10 @@
 5. Fill out a request here ( https://github.com/cagnulein/qdomyos-zwift/issues ) and attach the debug log and any other useful information.
 
 
+https://github.com/user-attachments/assets/90c54b70-3d43-4e49-9163-1a9474a403e2
+
+
+
 https://github.com/user-attachments/assets/1038077f-7cef-437c-89c4-927ea2f534b3
 
 
