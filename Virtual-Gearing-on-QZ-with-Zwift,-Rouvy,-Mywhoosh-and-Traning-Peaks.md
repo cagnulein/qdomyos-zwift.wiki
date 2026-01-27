@@ -15,6 +15,16 @@ Then close the companion and open QZ and enable the Zwift Click setting under ac
 
 <img width="631" alt="Screenshot 2024-11-19 at 11 37 22" src="https://github.com/user-attachments/assets/da712b43-7a50-4099-902d-5fb5e59c3159">
 
+### Zwift Click v2
+
+If you are using the v2 version, please note that Zwift has introduced hardware locks. To use it with QZ, follow these steps:
+
+Daily Unlock: Because Zwift has locked the v2, you must first pair the controllers with the official Zwift app for at least 2 minutes. This process unlocks the hardware for QZ for the rest of the day.
+
+Setup: Once unlocked, simply enable the Zwift Click setting under the Accessories settings in QZ.
+
+Wake Up: Always remember to wake up the controllers (press a button) before starting the QZ app.
+
 ### Zwift Play and Ride
 
 Enable the Zwift Play under the accessories settings->Zwift in QZ and restart QZ.
