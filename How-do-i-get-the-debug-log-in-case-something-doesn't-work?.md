@@ -1,3 +1,17 @@
+### QZ 2.21.6 and later — recommended method
+
+Starting from QZ 2.21.6, QZ can automatically send the debug log to your email address.
+
+1. Open Settings → General Options and enter your email address.
+2. Open Settings → Experimental Settings and enable Debug Log.
+3. Restart QZ.
+4. Reproduce the problem.
+5. Press Stop in QZ.
+6. QZ will automatically send the current debug log to the email address configured in General Options.
+7. Reply to the support email or open a GitHub issue and attach/forward the received debug log.
+
+If you are using a QZ version older than 2.21.6, or if the automatic email does not arrive, use the manual instructions below.
+
 ### iOS
 1. Enable the debug log in the experimental settings
 2. Quit and Restart QZ
